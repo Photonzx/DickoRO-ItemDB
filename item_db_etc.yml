@@ -21160,3 +21160,32 @@ Body:
     Locations:
       Ammo: true
     EquipLevelMin: 99
+  - Id: 90000
+    AegisName: Dragenergy_Gold_G
+    Name: Gold Dragon Orb
+    Type: Etc
+    Weight: 10
+    Flags:
+      BuyingStore: true    
+  - Id: 90001
+    AegisName: Golden_Feather_G
+    Name: Golden Feather
+    Type: Etc
+    Buy: 650
+    Weight: 0.1
+    Flags:
+      BuyingStore: true
+  - Id: 90002
+    AegisName: Golden_Thread_G
+    Name: Golden Thread
+    Type: Etc
+    Weight: 0.1
+    Flags:
+      BuyingStore: true     
+  - Id: 90003
+    AegisName: Heros_Gold_Bar_G
+    Name: Heros Gold Bar
+    Type: Etc
+    Weight: 0.1
+    Flags:
+      BuyingStore: true         

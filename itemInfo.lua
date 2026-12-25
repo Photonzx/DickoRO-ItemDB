@@ -15,7 +15,7 @@ tbl = {
 			"A potion made from grinded Red Herbs.",
 			"^FFFFFF_^000000",
 			"Class:^0000FF Restorative^000000",
-			"Heal:^009900 45 - 65^000000 HP",
+			"Heal:^009900 3%^000000 of HP",
 			"Weight:^009900 7^000000"
 		},
 		slotCount = 0,
@@ -32,7 +32,7 @@ tbl = {
 			"A potion made from grinded Red and Yellow Herbs.",
 			"^FFFFFF_^000000",
 			"Class:^0000FF Restorative^000000",
-			"Heal:^009900 105 - 145^000000 HP",
+			"Heal:^009900 7%^000000 of HP",
 			"Weight:^009900 10^000000"
 		},
 		slotCount = 0,
@@ -49,7 +49,7 @@ tbl = {
 			"A potion made from grinded Yellow Herbs.",
 			"^FFFFFF_^000000",
 			"Class:^0000FF Restorative^000000",
-			"Heal:^009900 175 - 235^000000 HP",
+			"Heal:^009900 12%^000000 of HP",
 			"Weight:^009900 13^000000"
 		},
 		slotCount = 0,
@@ -66,7 +66,7 @@ tbl = {
 			"A potion made from grinded White Herbs.",
 			"^FFFFFF_^000000",
 			"Class:^0000FF Restorative^000000",
-			"Heal:^009900 325 - 405^000000 HP",
+			"Heal:^009900 25%^000000 HP",
 			"Weight:^009900 15^000000"
 		},
 		slotCount = 0,
@@ -83,7 +83,7 @@ tbl = {
 			"A potion made from grinded Blue Herbs.",
 			"^FFFFFF_^000000",
 			"Class:^0000FF Restorative^000000",
-			"Heal:^009900 40 - 60^000000 SP",
+			"Heal:^009900 25%^000000 of SP",
 			"Weight:^009900 15^000000"
 		},
 		slotCount = 0,
@@ -1800,6 +1800,7 @@ tbl = {
 			"^FFFFFF_^000000",
 			"Class:^0000FF Restorative^000000",
 			"Heal:^009900 100%^000000 HP, ^009900100%^000000 SP",
+			"Reuse Delays:^009900 1.5sec^000000 HP",
 			"Weight:^009900 30^000000"
 		},
 		slotCount = 0,
@@ -1817,6 +1818,7 @@ tbl = {
 			"^FFFFFF_^000000",
 			"Class:^0000FF Restorative^000000",
 			"Heal:^009900 50%^000000 HP, ^00990050%^000000 SP",
+			"Reuse Delays:^009900 1.2sec^000000 HP",
 			"Weight:^009900 30^000000"
 		},
 		slotCount = 0,
@@ -3217,6 +3219,7 @@ tbl = {
 		identifiedDisplayName = "Ora Ora",
 		identifiedResourceName = "오라오라",
 		identifiedDescriptionName = {
+			"^0000FF [Quest Item]^000000",
 			"A trap that uses sticky, sweet scented liquid to lure and ensnare Thief Bugs. Handy if bugs are totally infesting a home.",
 			"^FFFFFF_^000000",
 			"Weight:^009900 20^000000"
@@ -3292,6 +3295,7 @@ tbl = {
 		identifiedDisplayName = "Four Leaf Clover",
 		identifiedResourceName = "네잎클로버",
 		identifiedDescriptionName = {
+			"^0000FF [Quest Item]^000000",
 			"An extremely rare clover with four leaves. Legends say that merely holding a Four Leaf Clover is a sign of great fortune to come.",
 			"^FFFFFF_^000000",
 			"Weight:^009900 1^000000"
@@ -3472,6 +3476,7 @@ tbl = {
 		identifiedDisplayName = "Garnet",
 		identifiedResourceName = "검붉은보석",
 		identifiedDescriptionName = {
+			"^0000FF [Quest Item]^000000",
 			"A dark red jewel that is the birthstone for people born in January.",
 			"^FFFFFF_^000000",
 			"Weight:^009900 10^000000"
@@ -3487,6 +3492,7 @@ tbl = {
 		identifiedDisplayName = "Amethyst",
 		identifiedResourceName = "보라색보석",
 		identifiedDescriptionName = {
+			"^0000FF [Quest Item]^000000",
 			"A purple jewel that is the birthstone for people born in February.",
 			"^FFFFFF_^000000",
 			"Weight:^009900 10^000000"
@@ -3502,6 +3508,7 @@ tbl = {
 		identifiedDisplayName = "Aquamarine",
 		identifiedResourceName = "하늘색보석",
 		identifiedDescriptionName = {
+			"^0000FF [Quest Item]^000000",
 			"A clear, sky blue jewel that is the birthstone for people born in March.",
 			"^FFFFFF_^000000",
 			"Weight:^009900 10^000000"
@@ -3517,6 +3524,7 @@ tbl = {
 		identifiedDisplayName = "Emerald",
 		identifiedResourceName = "초록색보석",
 		identifiedDescriptionName = {
+			"^0000FF [Quest Item]^000000",
 			"A brilliant, green jewel that is the birthstone for people born in May.",
 			"^FFFFFF_^000000",
 			"Weight:^009900 10^000000"
@@ -3532,6 +3540,7 @@ tbl = {
 		identifiedDisplayName = "Pearl",
 		identifiedResourceName = "분홍색보석",
 		identifiedDescriptionName = {
+			"^0000FF [Quest Item]^000000",
 			"A pink jewel that is the birthstone for people born in June.",
 			"^FFFFFF_^000000",
 			"Weight:^009900 10^000000"
@@ -3547,6 +3556,7 @@ tbl = {
 		identifiedDisplayName = "Ruby",
 		identifiedResourceName = "진홍색보석",
 		identifiedDescriptionName = {
+			"^0000FF [Quest Item]^000000",
 			"A deep maroon jewel that is the birthstone for people born in July.",
 			"^FFFFFF_^000000",
 			"Weight:^009900 10^000000"
@@ -3562,6 +3572,7 @@ tbl = {
 		identifiedDisplayName = "Cursed Ruby",
 		identifiedResourceName = "진홍색보석",
 		identifiedDescriptionName = {
+			"^0000FF [Quest Item]^000000",
 			"A ruby containing mysterious powers.",
 			"^FFFFFF_^000000",
 			"Weight:^009900 10^000000"
@@ -3577,6 +3588,7 @@ tbl = {
 		identifiedDisplayName = "Sardonyx",
 		identifiedResourceName = "붉은색보석",
 		identifiedDescriptionName = {
+			"^0000FF [Quest Item]^000000",
 			"An onyx with alternating brown and white bands of sard. It's the birthstone for people born in August.",
 			"^FFFFFF_^000000",
 			"Weight:^009900 10^000000"
@@ -3592,6 +3604,7 @@ tbl = {
 		identifiedDisplayName = "Sapphire",
 		identifiedResourceName = "파란색보석",
 		identifiedDescriptionName = {
+			"^0000FF [Quest Item]^000000",
 			"A dark blue gem that is the birthstone for people born during September.",
 			"^FFFFFF_^000000",
 			"Weight:^009900 10^000000"
@@ -3607,6 +3620,7 @@ tbl = {
 		identifiedDisplayName = "Opal",
 		identifiedResourceName = "하얀색보석",
 		identifiedDescriptionName = {
+			"^0000FF [Quest Item]^000000",
 			"A gem displaying an array of brilliant colors that is the birthstone for people born in October.",
 			"^FFFFFF_^000000",
 			"Weight:^009900 10^000000"
@@ -3622,6 +3636,7 @@ tbl = {
 		identifiedDisplayName = "Topaz",
 		identifiedResourceName = "노란색보석",
 		identifiedDescriptionName = {
+			"^0000FF [Quest Item]^000000",
 			"A golden gem that is the birthstone for people born in November.",
 			"^FFFFFF_^000000",
 			"Weight:^009900 10^000000"
@@ -3637,6 +3652,7 @@ tbl = {
 		identifiedDisplayName = "Zircon",
 		identifiedResourceName = "청록색보석",
 		identifiedDescriptionName = {
+			"^0000FF [Quest Item]^000000",
 			"A dazzling white-blue gem that is the birthstone for the month of December.",
 			"^FFFFFF_^000000",
 			"Weight:^009900 10^000000"
@@ -3772,6 +3788,7 @@ tbl = {
 		identifiedDisplayName = "Pencil Case",
 		identifiedResourceName = "연필꽃이",
 		identifiedDescriptionName = {
+			"^0000FF [Quest Item]^000000",
 			"A case for containing pencils. It'd be a nice gift for artists, writers, students and the like",
 			"^FFFFFF_^000000",
 			"Weight:^009900 10^000000"
@@ -3787,6 +3804,7 @@ tbl = {
 		identifiedDisplayName = "Rouge",
 		identifiedResourceName = "화장품",
 		identifiedDescriptionName = {
+			"^0000FF [Quest Item]^000000",
 			"Make-up for rich women that is made of extracts from plants and animals. When applied to the skin, it shines in a lustrous, attractive red color.",
 			"^FFFFFF_^000000",
 			"Weight:^009900 1^000000"
@@ -3939,6 +3957,7 @@ tbl = {
 		identifiedDisplayName = "Frozen Rose",
 		identifiedResourceName = "얼음장미",
 		identifiedDescriptionName = {
+			"^0000FF [Quest Item]^000000",
 			"Sculpted out of ice by masters in the Arctic, this unique and beautiful rose makes a great gift.",
 			"^FFFFFF_^000000",
 			"Weight:^009900 1^000000"
@@ -5034,6 +5053,7 @@ tbl = {
 		identifiedDisplayName = "Heroic Emblem",
 		identifiedResourceName = "오크용자의증표",
 		identifiedDescriptionName = {
+			"^0000FF [Quest Item]^000000",
 			"An emblem given to an Orc Warrior that is proof of his heroism.",
 			"^FFFFFF_^000000",
 			"Weight:^009900 1^000000"
@@ -5049,6 +5069,7 @@ tbl = {
 		identifiedDisplayName = "Gold",
 		identifiedResourceName = "황금",
 		identifiedDescriptionName = {
+			"^0000FF [Quest Item]^000000",
 			"Hard and stable metal that emits shines like sun. Undoubtedly, it is more precious than other metal due its rareness, can be sold to Merchants in town.",
 			"^FFFFFF_^000000",
 			"Weight:^009900 20^000000"
@@ -5139,6 +5160,7 @@ tbl = {
 		identifiedDisplayName = "Scarlet Dyestuffs",
 		identifiedResourceName = "빨간색염료",
 		identifiedDescriptionName = {
+			"^0000FF [Quest Item]^000000",
 			"Made of Red Herb,can be used to dye the fabric or hair Red.",
 			"^FFFFFF_^000000",
 			"Weight:^009900 15^000000"
@@ -5154,6 +5176,7 @@ tbl = {
 		identifiedDisplayName = "Lemon Dyestuffs",
 		identifiedResourceName = "노란색염료",
 		identifiedDescriptionName = {
+			"^0000FF [Quest Item]^000000",
 			"Made of Yellow Herb,can be used to dye the fabric or hair Yellow.",
 			"^FFFFFF_^000000",
 			"Weight:^009900 15^000000"
@@ -5169,6 +5192,7 @@ tbl = {
 		identifiedDisplayName = "Cobaltblue Dyestuffs",
 		identifiedResourceName = "파란색염료",
 		identifiedDescriptionName = {
+			"^0000FF [Quest Item]^000000",
 			"Made of Blue Herb,can be used to dye the fabric or hair Blue.",
 			"^FFFFFF_^000000",
 			"Weight:^009900 15^000000"
@@ -5184,6 +5208,7 @@ tbl = {
 		identifiedDisplayName = "Darkgreen Dyestuffs",
 		identifiedResourceName = "초록색염료",
 		identifiedDescriptionName = {
+			"^0000FF [Quest Item]^000000",
 			"Made of Green Herb,can be used to dye the fabric or hair Green.",
 			"^FFFFFF_^000000",
 			"Weight:^009900 15^000000"
@@ -5199,6 +5224,7 @@ tbl = {
 		identifiedDisplayName = "Orange Dyestuffs",
 		identifiedResourceName = "주홍색염료",
 		identifiedDescriptionName = {
+			"^0000FF [Quest Item]^000000",
 			"Made of Red and Yellow Herb,can be used to dye the fabric or hair Orange.",
 			"^FFFFFF_^000000",
 			"Weight:^009900 15^000000"
@@ -5214,6 +5240,7 @@ tbl = {
 		identifiedDisplayName = "Violet Dyestuffs",
 		identifiedResourceName = "보라색염료",
 		identifiedDescriptionName = {
+			"^0000FF [Quest Item]^000000",
 			"Made of Red and Blue Herb,can be used to dye the fabric or hair Purple.",
 			"^FFFFFF_^000000",
 			"Weight:^009900 15^000000"
@@ -5229,6 +5256,7 @@ tbl = {
 		identifiedDisplayName = "White Dyestuffs",
 		identifiedResourceName = "하얀색염료",
 		identifiedDescriptionName = {
+			"^0000FF [Quest Item]^000000",
 			"Made of White Herb,can be used to dye the fabric or hair White.",
 			"^FFFFFF_^000000",
 			"Weight:^009900 15^000000"
@@ -5244,6 +5272,7 @@ tbl = {
 		identifiedDisplayName = "Black Dyestuffs",
 		identifiedResourceName = "검은색염료",
 		identifiedDescriptionName = {
+			"^0000FF [Quest Item]^000000",
 			"Made of many kinds of Herbs,can be used to dye the fabric or hair Black.",
 			"^FFFFFF_^000000",
 			"Weight:^009900 15^000000"
@@ -26458,6 +26487,7 @@ tbl = {
 			"^008800Valkyrie Manteau^000000",
 			"^008800Valkyrie Shoes^000000",
 			"All stats +1",
+			"Immune to Freeze",
 			"Class:^6666CC Armor^000000",
 			"Defense:^0000FF 6^000000",
 			"Weight:^009900 280^000000",
@@ -35544,7 +35574,12 @@ tbl = {
 		unidentifiedDescriptionName = { "Unknown Item, can be identified by using a ^6666CCMagnifier^000000." },
 		identifiedDisplayName = "STR Glove",
 		identifiedResourceName = "힘의글러브",
-		identifiedDescriptionName = { "..." },
+		identifiedDescriptionName = {
+			"^0000FF [Quest Item]^000000",
+			"Str +3",
+			"If Str is 255 increases Atk by 1%",
+			"Weight:^009900 25^000000"
+			},
 		slotCount = 1,
 		ClassNum = 0,
 		costume = false
@@ -35555,7 +35590,12 @@ tbl = {
 		unidentifiedDescriptionName = { "Unknown Item, can be identified by using a ^6666CCMagnifier^000000." },
 		identifiedDisplayName = "INT Glove",
 		identifiedResourceName = "지력의글러브",
-		identifiedDescriptionName = { "..." },
+		identifiedDescriptionName = {
+			"^0000FF [Quest Item]^000000",
+			"Int +3",
+			"If Int is 255 increases Matk by 1%",
+			"Weight:^009900 25^000000"
+			},
 		slotCount = 1,
 		ClassNum = 0,
 		costume = false
@@ -35566,7 +35606,12 @@ tbl = {
 		unidentifiedDescriptionName = { "Unknown Item, can be identified by using a ^6666CCMagnifier^000000." },
 		identifiedDisplayName = "AGI Glove",
 		identifiedResourceName = "민첩의글러브",
-		identifiedDescriptionName = { "..." },
+		identifiedDescriptionName = {
+			"^0000FF [Quest Item]^000000",
+			"Agi +3",
+			"If Agi is 255 increases Flee by 5",
+			"Weight:^009900 25^000000"
+			},
 		slotCount = 1,
 		ClassNum = 0,
 		costume = false
@@ -35577,7 +35622,12 @@ tbl = {
 		unidentifiedDescriptionName = { "Unknown Item, can be identified by using a ^6666CCMagnifier^000000." },
 		identifiedDisplayName = "VIT Glove",
 		identifiedResourceName = "체력의글러브",
-		identifiedDescriptionName = { "..." },
+		identifiedDescriptionName = {
+			"^0000FF [Quest Item]^000000",
+			"Vit +3",
+			"If Vit is 255 increases Max HP by 1%",
+			"Weight:^009900 25^000000"
+			},
 		slotCount = 1,
 		ClassNum = 0,
 		costume = false
@@ -35588,7 +35638,12 @@ tbl = {
 		unidentifiedDescriptionName = { "Unknown Item, can be identified by using a ^6666CCMagnifier^000000." },
 		identifiedDisplayName = "DEX Glove",
 		identifiedResourceName = "손재주의글러브",
-		identifiedDescriptionName = { "..." },
+		identifiedDescriptionName = {
+			"^0000FF [Quest Item]^000000",
+			"Dex +3",
+			"If Dex is 255 increases Long-Ranged Atk by 2%",
+			"Weight:^009900 25^000000"
+			},
 		slotCount = 1,
 		ClassNum = 0,
 		costume = false
@@ -35599,7 +35654,12 @@ tbl = {
 		unidentifiedDescriptionName = { "Unknown Item, can be identified by using a ^6666CCMagnifier^000000." },
 		identifiedDisplayName = "LUK Glove",
 		identifiedResourceName = "행운의글러브",
-		identifiedDescriptionName = { "..." },
+		identifiedDescriptionName = {
+			"^0000FF [Quest Item]^000000",
+			"Luk +3",
+			"If Luk is 255 increases Critical Damage by 3%",
+			"Weight:^009900 25^000000"
+			},
 		slotCount = 1,
 		ClassNum = 0,
 		costume = false
@@ -211648,5 +211708,68 @@ tbl = {
 		slotCount = 0,
 		ClassNum = 1713,
 		costume = true
-	}
+	},
+	[90000] = {
+		unidentifiedDisplayName = "Gold Dragon Orb",
+		unidentifiedResourceName = "Dragenergy_Gold",
+		unidentifiedDescriptionName = { "" },
+		identifiedDisplayName = "Gold Dragon Orb",
+		identifiedResourceName = "Dragenergy_Gold",
+		identifiedDescriptionName = {
+			"^0000FF [Quest Item]^000000",
+			"Mystical crystal with the power of the gold dragon.",
+			"_______________________",
+			"^0000CCWeight:^000000 1"},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false,
+	},
+	[90001] = {
+		unidentifiedDisplayName = "Golden Feather",
+		unidentifiedResourceName = "금빛털",
+		unidentifiedDescriptionName = { "" },
+		identifiedDisplayName = "Golden Feather",
+		identifiedResourceName = "금빛털",
+		identifiedDescriptionName = {
+			"^0000FF [Quest Item]^000000",
+			"A sparkly and luxurious fur ball. It seems useful for decorating things.",
+			"_______________________",
+			"^0000CCWeight:^000000 1"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[90002] = {
+		unidentifiedDisplayName = "Golden Thread",
+		unidentifiedResourceName = "실타래",
+		unidentifiedDescriptionName = { "" },
+		identifiedDisplayName = "Golden Thread",
+		identifiedResourceName = "실타래",
+		identifiedDescriptionName = {
+			"^0000FF [Quest Item]^000000",
+			"A spool wrapped with golden fine thread.",
+			"_______________________",
+			"^0000CCWeight:^000000 1"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[90003] = {
+		unidentifiedDisplayName = "Herosria Gold Bar",
+		unidentifiedResourceName = "Heros_Gold_Bar",
+		unidentifiedDescriptionName = { "" },
+		identifiedDisplayName = "Herosria Gold Bar",
+		identifiedResourceName = "Heros_Gold_Bar",
+		identifiedDescriptionName = {
+			"^0000FF [Quest Item]^000000",
+			"Gold ore of the Herosria region was cast in the form of a barren.",
+			"_______________________",
+			"^0000CCWeight:^000000 1"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
 }

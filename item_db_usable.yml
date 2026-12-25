@@ -97,7 +97,7 @@ Body:
     Buy: 50
     Weight: 70
     Script: |
-      itemheal rand(45,65),0;
+      percentheal 3,0;
   - Id: 502
     AegisName: Orange_Potion
     Name: Orange Potion
@@ -105,7 +105,7 @@ Body:
     Buy: 200
     Weight: 100
     Script: |
-      itemheal rand(105,145),0;
+      percentheal 7,0;
   - Id: 503
     AegisName: Yellow_Potion
     Name: Yellow Potion
@@ -113,7 +113,7 @@ Body:
     Buy: 550
     Weight: 130
     Script: |
-      itemheal rand(175,235),0;
+      percentheal 12,0;
   - Id: 504
     AegisName: White_Potion
     Name: White Potion
@@ -121,7 +121,7 @@ Body:
     Buy: 1200
     Weight: 150
     Script: |
-      itemheal rand(325,405),0;
+      percentheal 25,0;
   - Id: 505
     AegisName: Blue_Potion
     Name: Blue Potion
@@ -129,7 +129,7 @@ Body:
     Buy: 5000
     Weight: 150
     Script: |
-      itemheal 0,rand(40,60);
+      percentheal 0,25;
   - Id: 506
     AegisName: Green_Potion
     Name: Green Potion
