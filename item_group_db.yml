@@ -369,8 +369,8 @@ Body:
             Rate: 12
           - Item: Gold_Pill
             Rate: 12
-          - Item: Ora_Ora
-            Rate: 12
+#          - Item: Ora_Ora
+#            Rate: 12
           - Item: Animal_Blood
             Rate: 12
           - Item: Hinalle
