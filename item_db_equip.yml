@@ -21569,7 +21569,11 @@ Body:
       NoMail: true
       NoAuction: true
     Script: |
-      bonus bMaxHP,10;
+      bonus bMaxHPrate,5;
+      bonus bMaxSPrate,5;
+      bonus bAtkRate,2;
+      bonus bMatkRate,2;
+      bonus bAllStats,5;
   - Id: 2648
     AegisName: Morpheus's_Ring
     Name: Morpheus's Ring
@@ -24801,10 +24805,9 @@ Body:
     Locations:
       Both_Accessory: true
     ArmorLevel: 1
-    EquipLevelMin: 100
+    EquipLevelMin: 1
     Script: |
-      bonus bMaxHP,100;
-      bonus bMaxSP,20;
+      bonus bStr,3;
       bonus bBaseAtk,(readparam(bStr)/10);
       if (readparam(bStr)>=110)
          bonus2 bAddClass,Class_All,1;
@@ -24818,10 +24821,9 @@ Body:
     Locations:
       Both_Accessory: true
     ArmorLevel: 1
-    EquipLevelMin: 100
+    EquipLevelMin: 1
     Script: |
-      bonus bMaxHP,100;
-      bonus bMaxSP,20;
+      bonus bInt,3;
       bonus bMatk,(readparam(bInt)/10);
       if (readparam(bInt)>=110)
          bonus bMatkRate,1;      
@@ -24835,10 +24837,9 @@ Body:
     Locations:
       Both_Accessory: true
     ArmorLevel: 1
-    EquipLevelMin: 100
+    EquipLevelMin: 1
     Script: |
-      bonus bMaxHP,100;
-      bonus bMaxSP,20;
+      bonus bAgi,3;
       bonus bFlee,(readparam(bAgi)/10);
       if (readparam(bAgi)>=110)
          bonus bFlee2,1;
@@ -24852,10 +24853,9 @@ Body:
     Locations:
       Both_Accessory: true
     ArmorLevel: 1
-    EquipLevelMin: 100
+    EquipLevelMin: 1
     Script: |
-      bonus bMaxHP,100;
-      bonus bMaxSP,20;
+      bonus bVit,3;
       bonus bMaxHP,(readparam(bVit)/10)*50;
       if (readparam(bVit)>=110)
          bonus bMaxHPrate,1;
@@ -24869,10 +24869,9 @@ Body:
     Locations:
       Both_Accessory: true
     ArmorLevel: 1
-    EquipLevelMin: 100
+    EquipLevelMin: 1
     Script: |
-      bonus bMaxHP,100;
-      bonus bMaxSP,20;
+      bonus bDex,3;
       bonus bHit,(readparam(bDex)/10);
       if (readparam(bDex)>=110)
          bonus bLongAtkRate,1;
@@ -24886,10 +24885,9 @@ Body:
     Locations:
       Both_Accessory: true
     ArmorLevel: 1
-    EquipLevelMin: 100
+    EquipLevelMin: 1
     Script: |
-      bonus bMaxHP,100;
-      bonus bMaxSP,20;
+      bonus bLuk,3;
       bonus bCritical,(readparam(bLuk)/10);
       if (readparam(bLuk)>=110)
          bonus bCritAtkRate,1;      
