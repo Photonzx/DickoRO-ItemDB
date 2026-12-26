@@ -717,8 +717,8 @@ Body:
             Rate: 12
           - Item: Wild_Boar's_Mane
             Rate: 12
-          - Item: Tiger's_Skin
-            Rate: 12
+#         - Item: Tiger's_Skin
+#            Rate: 12
           - Item: Limb_Of_Mantis
             Rate: 12
           - Item: Blossom_Of_Maneater
@@ -1853,10 +1853,10 @@ Body:
             Rate: 12
           - Item: Fright_Paper_Blade
             Rate: 12
-          - Item: Broken_Pharaoh_Symbol
-            Rate: 12
-          - Item: Tutankhamen's_Mask
-            Rate: 12
+#          - Item: Broken_Pharaoh_Symbol
+#            Rate: 12
+#          - Item: Tutankhamen's_Mask
+#            Rate: 12
           - Item: Harpy's_Feather
             Rate: 12
           - Item: Harpy's_Claw
@@ -3583,8 +3583,8 @@ Body:
             Rate: 1
           - Item: Oridecon_Hammer
             Rate: 1
-          - Item: Ora_Ora
-            Rate: 1
+#          - Item: Ora_Ora
+#            Rate: 1
           - Item: Animal_Blood
             Rate: 1
           - Item: Hinalle
@@ -5491,8 +5491,8 @@ Body:
         List:
           - Item: Old_Blue_Box
             Rate: 6
-          - Item: Union_Of_Tribe
-            Rate: 6
+#          - Item: Union_Of_Tribe
+#            Rate: 6
           - Item: Poison_Bottle
             Rate: 3
           - Item: Crystal_Jewel__
@@ -5741,8 +5741,8 @@ Body:
             Rate: 14
           - Item: Gold_Pill
             Rate: 14
-          - Item: Ora_Ora
-            Rate: 14
+#          - Item: Ora_Ora
+#            Rate: 14
           - Item: Animal_Blood
             Rate: 14
           - Item: Hinalle
@@ -6089,8 +6089,8 @@ Body:
             Rate: 14
           - Item: Wild_Boar's_Mane
             Rate: 14
-          - Item: Tiger's_Skin
-            Rate: 14
+#          - Item: Tiger's_Skin
+#            Rate: 14
           - Item: Limb_Of_Mantis
             Rate: 14
           - Item: Blossom_Of_Maneater
