@@ -1813,8 +1813,8 @@ Body:
             Rate: 12
           - Item: Burn_Tree
             Rate: 12
-          - Item: Broken_Armor_Piece
-            Rate: 12
+#          - Item: Broken_Armor_Piece
+#           Rate: 12
           - Item: Broken_Shell
             Rate: 12
           - Item: Tatters_Clothes
@@ -1931,8 +1931,8 @@ Body:
             Rate: 12
           - Item: Great_Wing
             Rate: 12
-          - Item: Taegeuk_Plate
-            Rate: 12
+#          - Item: Taegeuk_Plate
+#            Rate: 12
           - Item: Leopard_Skin
             Rate: 12
           - Item: Leopard_Talon
@@ -1989,8 +1989,8 @@ Body:
             Rate: 12
           - Item: Dullahan_Armor
             Rate: 12
-          - Item: Rojerta_Piece
-            Rate: 12
+#          - Item: Rojerta_Piece
+#            Rate: 12
           - Item: Hanging_Doll
             Rate: 12
           - Item: Needle_Pouch
@@ -2079,10 +2079,10 @@ Body:
             Rate: 1
           - Item: Bloody_Page
             Rate: 1
-          - Item: Piece_Of_Bone_Armor
-            Rate: 1
-          - Item: Scale_Of_Red_Dragon
-            Rate: 1
+#          - Item: Piece_Of_Bone_Armor
+#            Rate: 1
+#          - Item: Scale_Of_Red_Dragon
+#            Rate: 1
           - Item: Yellow_Spice
             Rate: 1
           - Item: Sweet_Sauce
@@ -2109,12 +2109,12 @@ Body:
             Rate: 1
           - Item: Burnt_Parts
             Rate: 1
-          - Item: Pocket_Watch
-            Rate: 1
+#          - Item: Pocket_Watch
+#            Rate: 1
           - Item: Ice_Heart
             Rate: 15
-          - Item: Ice_Scale
-            Rate: 15
+#          - Item: Ice_Scale
+#           Rate: 15
           - Item: Bloody_Rune
             Rate: 15
           - Item: Rotten_Meat
