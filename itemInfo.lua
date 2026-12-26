@@ -25198,6 +25198,7 @@ tbl = {
 		identifiedDescriptionName = {
 			"A fashion accessory that gives ears that vaunted, elvish look.",
 			"For some, it is an incredible turn-on.",
+			"Int +1",
 			"Class:^6666CC Headgear^000000",
 			"Defense:^0000FF 0^000000",
 			"Position:^6666CC Middle^000000",
@@ -25205,7 +25206,7 @@ tbl = {
 			"Level Requirement:^009900 70^000000",
 			"Jobs:^6666CC All except Novice^000000"
 		},
-		slotCount = 0,
+		slotCount = 1,
 		ClassNum = 73,
 		costume = false
 	},
@@ -53453,7 +53454,7 @@ tbl = {
 			"Level Requirement:^009900 70^000000",
 			"Jobs:^6666CC All^000000"
 		},
-		slotCount = 0,
+		slotCount = 1,
 		ClassNum = 152,
 		costume = false
 	},
@@ -53576,7 +53577,7 @@ tbl = {
 			"Level Requirement:^009900 70^000000",
 			"Jobs:^6666CC All^000000"
 		},
-		slotCount = 0,
+		slotCount = 1,
 		ClassNum = 158,
 		costume = false
 	},
@@ -211835,4 +211836,70 @@ tbl = {
 		ClassNum = 0,
 		costume = false
 	},
+	[55000] = {
+		unidentifiedDisplayName = "Yggdrasil Berry Box (10)",
+		unidentifiedResourceName = "한방약재",
+		unidentifiedDescriptionName = { "..." },
+		identifiedDisplayName = "Yggdrasil Berry Box (10)",
+		identifiedResourceName = "한방약재",
+		identifiedDescriptionName = { "..." },
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[55001] = {
+		unidentifiedDisplayName = "Thunder Box (10)",
+		unidentifiedResourceName = "벼락의상자",
+		unidentifiedDescriptionName = { "..." },
+		identifiedDisplayName = "Thunder Box (10)",
+		identifiedResourceName = "벼락의상자",
+		identifiedDescriptionName = { "..." },
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[55002] = {
+		unidentifiedDisplayName = "Yggdrasil Seed Box (10)",
+		unidentifiedResourceName = "초록상자",
+		unidentifiedDescriptionName = { "..." },
+		identifiedDisplayName = "Yggdrasil Seed Box (10)",
+		identifiedResourceName = "초록상자",
+		identifiedDescriptionName = { "..." },
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[55003] = {
+		unidentifiedDisplayName = "Resentment Box (10)",
+		unidentifiedResourceName = "원한의상자",
+		unidentifiedDescriptionName = { "..." },
+		identifiedDisplayName = "Resentment Box (10)",
+		identifiedResourceName = "원한의상자",
+		identifiedDescriptionName = { "..." },
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[55004] = {
+		unidentifiedDisplayName = "Gloom Box (10)",
+		unidentifiedResourceName = "졸린상자",
+		unidentifiedDescriptionName = { "..." },
+		identifiedDisplayName = "Gloom Box (10)",
+		identifiedResourceName = "졸린상자",
+		identifiedDescriptionName = { "..." },
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[55005] = {
+		unidentifiedDisplayName = "Drowsiness Box (10)",
+		unidentifiedResourceName = "폭우의상자",
+		unidentifiedDescriptionName = { "..." },
+		identifiedDisplayName = "Drowsiness Box (10)",
+		identifiedResourceName = "폭우의상자",
+		identifiedDescriptionName = { "..." },
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},	
 }

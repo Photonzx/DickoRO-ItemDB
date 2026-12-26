@@ -22102,3 +22102,51 @@ Body:
       Third_Upper: true
       Third_Baby: true
     EquipLevelMin: 1
+  - Id: 55000
+    AegisName: Yggdrasilberry_Box
+    Name: Yggdrasil Berry Box
+    Type: Cash
+    Buy: 5
+    Weight: 0
+    Script: |
+      getitem 607,10;
+  - Id: 55001
+    AegisName: Thunder_Box
+    Name: Thunder Box
+    Type: Cash
+    Buy: 5
+    Weight: 0
+    Script: |
+      getitem 12028,10;
+  - Id: 55002
+    AegisName: Yggdrasilseed_Box
+    Name: Yggdrasil Seed Box
+    Type: Cash
+    Buy: 5
+    Weight: 0
+    Script: |
+      getitem 608,10;
+  - Id: 55003
+    AegisName: Resentment_Box
+    Name: Resentment Box
+    Type: Cash
+    Buy: 5
+    Weight: 0
+    Script: |
+      getitem 12023,10;
+  - Id: 55004
+    AegisName: Gloom_Box
+    Name: Gloom Box
+    Type: Cash
+    Buy: 5
+    Weight: 0
+    Script: |
+      getitem 12029,10;
+  - Id: 55005
+    AegisName: Drowsiness_Box
+    Name: Drowsiness Box
+    Type: Cash
+    Buy: 5
+    Weight: 0
+    Script: |
+      getitem 12031,10;      

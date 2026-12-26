@@ -16567,6 +16567,7 @@ Body:
     Type: Armor
     Buy: 20
     Weight: 100
+    Slots: 1
     Jobs:
       All: true
       Novice: false
@@ -16576,6 +16577,8 @@ Body:
     ArmorLevel: 1
     EquipLevelMin: 70
     View: 73
+    Script: |
+      bonus bInt,1;
   - Id: 2287
     AegisName: Pirate_Bandana
     Name: Pirate Bandana
@@ -16699,6 +16702,7 @@ Body:
     Type: Armor
     Buy: 1500
     Weight: 100
+    Slots: 1
     Jobs:
       All: true
       Novice: false
@@ -16709,6 +16713,7 @@ Body:
     View: 82
     Script: |
       bonus2 bResEff,Eff_Blind,10000;
+      bonus bAgi,1;
   - Id: 2296
     AegisName: Binoculars
     Name: Binoculars
@@ -16716,6 +16721,7 @@ Body:
     Buy: 20
     Weight: 100
     Defense: 1
+    Slots: 1
     Jobs:
       Archer: true
       BardDancer: true
@@ -25991,6 +25997,7 @@ Body:
     Buy: 20
     Weight: 100
     Defense: 1
+    Slots: 1
     Locations:
       Head_Mid: true
     ArmorLevel: 1
@@ -26098,6 +26105,7 @@ Body:
     Buy: 20
     Weight: 100
     Defense: 1
+    Slots: 1
     Locations:
       Head_Mid: true
     ArmorLevel: 1
@@ -26532,6 +26540,7 @@ Body:
     Type: Armor
     Buy: 20
     Weight: 100
+    Slots: 1
     Jobs:
       All: true
       Novice: false
@@ -26543,6 +26552,7 @@ Body:
     Script: |
       bonus2 bResEff,Eff_Blind,10000;
       bonus2 bResEff,Eff_Stun,200;
+      bonus bVit,1;
   - Id: 5105
     AegisName: Hat_Of_Cake_
     Name: 2nd Anniversary Hat
@@ -33178,6 +33188,205 @@ Body:
     Script: |
       bonus bInt,2;
       skill "PR_MAGNIFICAT", 3;
+  - Id: 5465
+    AegisName: Celestial_Hat
+    Name: Hat Of Fortune
+    Type: Armor
+    Buy: 20
+    Weight: 500
+    Defense: 3
+    Slots: 1
+    Locations:
+      Head_Top: true
+    ArmorLevel: 1
+    EquipLevelMin: 40
+    Refineable: true
+    View: 462
+    Script: |
+      bonus bLuk,2;
+      bonus bMdef,5;
+      .@r = getrefine();
+      if (.@r>4)
+         bonus bLuk,.@r-4;
+  - Id: 5466
+    AegisName: Wind_Milestone
+    Name: Wind Milestone
+    Type: Armor
+    Buy: 20
+    Weight: 100
+    Defense: 2
+    Slots: 1
+    Locations:
+      Head_Top: true
+    ArmorLevel: 1
+    EquipLevelMin: 30
+    Refineable: true
+    View: 463
+    Script: |
+      bonus bAgi,2;
+      skill "AL_TELEPORT",1;
+  - Id: 5467
+    AegisName: Helm_Of_Dragoon
+    Name: Helm Of Dragon
+    Type: Armor
+    Buy: 20
+    Weight: 1000
+    Defense: 10
+    Slots: 1
+    Locations:
+      Head_Top: true
+    ArmorLevel: 1
+    EquipLevelMin: 1
+    Refineable: true
+    View: 464
+    Trade:
+      Override: 100
+      NoDrop: true
+    Script: |
+      bonus bStr,2;
+      bonus bInt,2;
+      bonus bDex,2;
+      .@r = getrefine();
+      if (.@r>=7)
+         bonus2 bExpAddRace,RC_Dragon,3;
+      if (.@r>=9)
+         bonus2 bExpAddRace,RC_Dragon,5;
+      bonus3 bAutoSpell,"NPC_DRAGONFEAR",1,30;
+  - Id: 5468
+    AegisName: Parade_Cap
+    Name: Parade Hat
+    Type: Armor
+    Buy: 20
+    Weight: 800
+    Defense: 3
+    Slots: 1
+    Locations:
+      Head_Top: true
+    ArmorLevel: 1
+    Refineable: true
+    View: 465
+    Script: |
+      bonus bDelayrate,-5;
+      bonus bMdef,2;
+      .@r = getrefine();
+      if (.@r>5)
+         bonus bVariableCastrate,-(.@r-5);
+  - Id: 5469
+    AegisName: Noble_Hat
+    Name: Musketeer Hat
+    Type: Armor
+    Buy: 20
+    Weight: 300
+    Defense: 4
+    Slots: 1
+    Locations:
+      Head_Top: true
+    ArmorLevel: 1
+    EquipLevelMin: 60
+    Refineable: true
+    View: 466
+    Trade:
+      Override: 100
+      NoDrop: true
+    Script: |
+      bonus bDex,3;
+      bonus bFlee,3;
+      .@r = getrefine();
+      if (.@r>=7) {
+         bonus bFlee,3;
+         bonus bLongAtkRate,3;
+      }
+      if (.@r>=9) {
+         bonus bFlee,4;
+         bonus bLongAtkRate,2;
+      }
+  - Id: 5470
+    AegisName: Eyes_Of_Darkness
+    Name: Eye Of Darkness
+    Type: Armor
+    Buy: 20
+    Weight: 100
+    Defense: 1
+    Locations:
+      Head_Mid: true
+    ArmorLevel: 1
+    EquipLevelMin: 50
+    View: 467
+    Script: |
+      bonus bDex,1;
+      bonus2 bResEff,Eff_Blind,10000;
+  - Id: 5471
+    AegisName: Hairband_Of_Reginleif
+    Name: Hairband Of Reginleif
+    Type: Armor
+    Buy: 20
+    Weight: 800
+    Defense: 2
+    Locations:
+      Head_Mid: true
+    ArmorLevel: 1
+    EquipLevelMin: 50
+    View: 468
+    Script: |
+      bonus2 bSubEle,Ele_Water,3;
+      bonus2 bSubEle,Ele_Fire,3;
+      bonus2 bSubEle,Ele_Undead,3;
+      bonus2 bSubEle,Ele_Ghost,3;
+  - Id: 5472
+    AegisName: Red_White_Hat
+    Name: Red Hat
+    Type: Armor
+    Buy: 20
+    Weight: 100
+    Locations:
+      Head_Top: true
+    ArmorLevel: 1
+    Refineable: true
+    View: 469
+    Script: |
+      bonus3 bAddMonsterDropItem,554,RC_DemiHuman,200;
+  - Id: 5473
+    AegisName: Forceps_Hairpin
+    Name: Nipper Crab Hairpin
+    Type: Armor
+    Buy: 20
+    Weight: 500
+    Defense: 8
+    Locations:
+      Head_Top: true
+    ArmorLevel: 1
+    EquipLevelMin: 30
+    Refineable: true
+    View: 470
+    Script: |
+      bonus3 bAutoSpellWhenHit,"MG_COLDBOLT",1,30;
+      bonus3 bAddMonsterDropItem,991,RC_Fish,100;
+  - Id: 5474
+    AegisName: Notice_Board
+    Name: AFK Hat
+    Type: Armor
+    Buy: 20
+    Weight: 700
+    Defense: 2
+    Locations:
+      Head_Top: true
+    ArmorLevel: 1
+    EquipLevelMin: 10
+    View: 471
+  - Id: 5475
+    AegisName: Cube_Mask
+    Name: Mask Cube
+    Type: Armor
+    Buy: 20
+    Weight: 100
+    Defense: 1
+    Locations:
+      Head_Low: true
+      Head_Mid: true
+    ArmorLevel: 1
+    View: 472
+    Script: |
+      bonus bAllStats,1;      
   - Id: 5476
     AegisName: Hairband_Of_Grandpeco
     Name: Grand Peco Hairband
