@@ -41383,3 +41383,617 @@ Body:
     ArmorLevel: 1
     EquipLevelMin: 1
     View: 654
+  - Id: 20490
+    AegisName: C_Full_Blossom_Sakura_Hairpin_Blue
+    Name: Costume Full Blossom Sakura Hairpin Blue
+    Type: Armor
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    EquipLevelMin: 1
+    View: 1476
+  - Id: 20491
+    AegisName: C_Laser_of_Eagle
+    Name: Costume Laser of Eagle
+    Type: Armor
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    EquipLevelMin: 1
+    View: 1424
+  - Id: 20492
+    AegisName: C_Unidentified_Flying_Poring
+    Name: Costume Unidentified Flying Poring
+    Type: Armor
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    EquipLevelMin: 1
+    View: 1017
+  - Id: 20493
+    AegisName: C_Wing_Headphone
+    Name: Costume Wing Headphone
+    Type: Armor
+    Locations:
+      Costume_Head_Mid: true
+    ArmorLevel: 1
+    EquipLevelMin: 1
+    View: 1347
+  - Id: 20495
+    AegisName: C_Quati_Hat_J
+    Name: Costume Quati Hat
+    Type: Armor
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    EquipLevelMin: 1
+    View: 527
+  - Id: 20496
+    AegisName: C_Black_Shiba_Inu_Hat
+    Name: Costume Black Shiba Inu Hat
+    Type: Armor
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    EquipLevelMin: 1
+    View: 894
+  - Id: 20497
+    AegisName: C_Umbala_Spirit
+    Name: Costume Umbala Spirit
+    Type: Armor
+    Locations:
+      Costume_Head_Low: true
+    ArmorLevel: 1
+    EquipLevelMin: 1
+    View: 675
+  - Id: 20498
+    AegisName: C_Elephant_Hat
+    Name: Costume Elephant Hat
+    Type: Armor
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    EquipLevelMin: 1
+    View: 215
+  - Id: 20499
+    AegisName: C_Cat_Ears_Hat
+    Name: Costume Cat Ears Hat
+    Type: Armor
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    EquipLevelMin: 1
+    View: 1479
+  - Id: 20500
+    AegisName: T_Archangel_Wing
+    Name: Archangel Wing
+    Type: Armor
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+    EquipLevelMin: 1
+    View: 1
+  - Id: 20502
+    AegisName: C_Devil_Wing
+    Name: Costume Little Devil Wings
+    Type: Armor
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+    EquipLevelMin: 1
+    View: 12
+  - Id: 20504
+    AegisName: C_Cupid_Wing_Pink
+    Name: Costume Cupid's Pink Wings
+    Type: Armor
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+    EquipLevelMin: 1
+    View: 14
+  - Id: 20506
+    AegisName: Invisible_Manteau
+    Name: Invisible Manteau
+    Type: Armor
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+    EquipLevelMin: 1
+  - Id: 20507
+    AegisName: C_Poring_Bag
+    Name: Costume Poring Bag
+    Type: Armor
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+    EquipLevelMin: 1
+    View: 16
+  - Id: 20508
+    AegisName: C_Poster_Girl_Hat
+    Name: Costume Poster Girl Hat
+    Type: Armor
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    EquipLevelMin: 1
+    View: 1446
+  - Id: 20509
+    AegisName: C_Wings_of_Uriel
+    Name: Costume Wings of Uriel
+    Type: Armor
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+    EquipLevelMin: 1
+    View: 17
+  - Id: 20510
+    AegisName: C_SwordWing
+    Name: Costume Sword Wing
+    Type: Armor
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+    EquipLevelMin: 1
+    View: 19
+  - Id: 20511
+    AegisName: C_Blue_Fairy_Wing
+    Name: Blue Wings of Fairy
+    Type: Armor
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+    EquipLevelMin: 1
+    View: 21
+  - Id: 20512
+    AegisName: C_Bag_of_Adventurer_j
+    Name: Costume Adventurer's Backpack
+    Type: Armor
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+    EquipLevelMin: 1
+    View: 2
+  - Id: 20514
+    AegisName: C_Thanatos_Sword
+    Name: Costume Thanatos Sword
+    Type: Armor
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+    EquipLevelMin: 1
+    View: 23
+  - Id: 20515
+    AegisName: C_Magic_Circle
+    Name: Costume Magic Circle
+    Type: Armor
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+    EquipLevelMin: 1
+    Script: |
+      hateffect(HAT_EF_MAGICCIRCLE,true);
+    UnEquipScript: |
+      hateffect(HAT_EF_MAGICCIRCLE,false);
+  - Id: 20516
+    AegisName: C_Wings_of_Michael
+    Name: Costume Wings of Michael
+    Type: Armor
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+    EquipLevelMin: 1
+    View: 24
+  - Id: 20517
+    AegisName: C_GiantCatBag_TW
+    Name: Costume Giant Cat Bag
+    Type: Armor
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+    EquipLevelMin: 1
+    View: 25
+  - Id: 20519
+    AegisName: C_Full_BloomCherry_Tree
+    Name: Costume Full Bloom Cherry Tree
+    Type: Armor
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+    EquipLevelMin: 1
+    Script: |
+      hateffect(HAT_EF_FULL_BLOOMCHERRY_TREE,true);
+    UnEquipScript: |
+      hateffect(HAT_EF_FULL_BLOOMCHERRY_TREE,false);
+  - Id: 20522
+    AegisName: C_Blessings_Of_Soul
+    Name: Costume Blessings Of Soul
+    Type: Armor
+    Locations:
+      Costume_Head_Low: true
+    ArmorLevel: 1
+    EquipLevelMin: 1
+    Script: |
+      hateffect(HAT_EF_C_BLESSINGS_OF_SOUL,true);
+    UnEquipScript: |
+      hateffect(HAT_EF_C_BLESSINGS_OF_SOUL,false);
+  - Id: 20524
+    AegisName: C_Shining_Angel_Wings
+    Name: Costume Shining Angel Wings
+    Type: Armor
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+    EquipLevelMin: 1
+    Script: |
+      hateffect(HAT_EF_C_SHINING_ANGEL_WING,true);
+    UnEquipScript: |
+      hateffect(HAT_EF_C_SHINING_ANGEL_WING,false);
+  - Id: 20525
+    AegisName: C_Bloody_Wing
+    Name: Costume Crimson Wings
+    Type: Armor
+    View: 33
+    Jobs:
+      All: true
+      Novice: false
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+  - Id: 20526
+    AegisName: C_BlueAngeling_Wing
+    Name: Costume Brilliant Blue Angel Wings
+    Type: Armor
+    View: 34
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+  - Id: 20528
+    AegisName: C_GoldButterfly_Wing
+    Name: Costume Golden Butterfly Wings
+    Type: Armor
+    View: 36
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+  - Id: 20530
+    AegisName: C_Wings_of_Gabriel
+    Name: Costume Wings of Gabriel
+    Type: Armor
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+    EquipLevelMin: 1
+    View: 37
+  - Id: 20533
+    AegisName: C_PinkButterfly_Wing_T
+    Name: Costume Pink Butterfly Wing
+    Type: Armor
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+    EquipLevelMin: 1
+    View: 38
+  - Id: 20535
+    AegisName: C_Digital_Space
+    Name: Costume Digital Space
+    Type: Armor
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+    EquipLevelMin: 1
+    Script: |
+      hateffect(HAT_EF_DIGITAL_SPACE,true);
+    UnEquipScript: |
+      hateffect(HAT_EF_DIGITAL_SPACE,false);
+  - Id: 20537
+    AegisName: C_Maple_Which_Falls_Rd
+    Name: Costume Falling Red Foliage
+    Type: Armor
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+    EquipLevelMin: 1
+    Script: |
+      hateffect(HAT_EF_C_MAPLE_WHICH_FALLS_RD,true);
+    UnEquipScript: |
+      hateffect(HAT_EF_C_MAPLE_WHICH_FALLS_RD,false);
+  - Id: 20538
+    AegisName: C_Magic_Circle_Rainbow
+    Name: Costume Magic Circle Rainbow
+    Type: Armor
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+    EquipLevelMin: 1
+    Script: |
+      hateffect(HAT_EF_MAGICCIRCLERAINBOW,true);
+    UnEquipScript: |
+      hateffect(HAT_EF_MAGICCIRCLERAINBOW,false);
+  - Id: 20541
+    AegisName: C_AngelRibbonWing_TW
+    Name: Costume Angel's Ribboned Wings
+    Type: Armor
+    View: 42
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+  - Id: 20543
+    AegisName: C_Halloween_Poring_Bag
+    Name: Costume Halloween Poring Bag
+    Type: Armor
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+    EquipLevelMin: 1
+    View: 44
+  - Id: 20546
+    AegisName: C_Backside_Ribbon_Bell
+    Name: Costume Giant Ribbon Bell
+    Type: Armor
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+    EquipLevelMin: 1
+    View: 46
+  - Id: 20547
+    AegisName: C_Ghost_Effect
+    Name: Costume Ghost Effect
+    Type: Armor
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+    EquipLevelMin: 1
+    Script: |
+      hateffect(HAT_EF_C_GHOST_EFFECT,true);
+    UnEquipScript: |
+      hateffect(HAT_EF_C_GHOST_EFFECT,false);
+  - Id: 20548
+    AegisName: Costume_Popping_Poring_Aura
+    Name: Costume Popping Poring Aura
+    Type: Armor
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+    EquipLevelMin: 1
+    Script: |
+      hateffect(HAT_EF_C_POPPING_PORING_AURA,true);
+    UnEquipScript: |
+      hateffect(HAT_EF_C_POPPING_PORING_AURA,false);
+  - Id: 20556
+    AegisName: C_99LV_ShadowC_Black
+    Name: Costume Aura of Night
+    Type: Armor
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+    EquipLevelMin: 1
+    Script: |
+      hateffect(HAT_EF_99LV_ShadowC_Black,true);
+    UnEquipScript: |
+      hateffect(HAT_EF_99LV_ShadowC_Black,false);
+  - Id: 20567
+    AegisName: C_160LV_ShadowC_Black
+    Name: Costume Aura of Darkness
+    Type: Armor
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+    EquipLevelMin: 1
+    Script: |
+      hateffect(HAT_EF_160LV_ShadowC_Black,true);
+    UnEquipScript: |
+      hateffect(HAT_EF_160LV_ShadowC_Black,false);
+  - Id: 20570
+    AegisName: C_HeartChocoBag
+    Name: Costume HeartChocoBag
+    Type: Armor
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+    EquipLevelMin: 1
+    View: 47
+  - Id: 20571
+    AegisName: C_Valkyrie_Wing
+    Name: Costume Valkyrie Wings
+    Type: Armor
+    View: 48
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+    Script: |
+      hateffect HAT_EF_C_VALKYRIE_WING,true;
+    UnEquipScript: |
+      hateffect HAT_EF_C_VALKYRIE_WING,false;
+  - Id: 20572
+    AegisName: C_WingOfHeart
+    Name: Costume WingOfHeart
+    Type: Armor
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+    EquipLevelMin: 1
+    View: 50
+  - Id: 20575
+    AegisName: C_School_Bag_BL
+    Name: Costume Backpack (Black)
+    Type: Armor
+    View: 52
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+    Trade:
+      Override: 100
+      NoDrop: true
+      NoTrade: true
+      NoCart: true
+      NoStorage: true
+      NoGuildStorage: true
+      NoMail: true
+      NoAuction: true
+  - Id: 20576
+    AegisName: C_Cat_Fork
+    Name: Costume Cat Fork
+    Type: Armor
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+    EquipLevelMin: 1
+    View: 53
+  - Id: 20577
+    AegisName: C_Balloon_Wing
+    Name: Costume Ballon Wings
+    Type: Armor
+    View: 54
+    Jobs:
+      All: true
+      Novice: false
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+  - Id: 20578
+    AegisName: C_Wings_Of_Raguel
+    Name: Costume Raguel's Wings
+    Type: Armor
+    View: 56
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+  - Id: 20579
+    AegisName: C_Wings_Of_Raphael
+    Name: Costume Raphael's Wings
+    Type: Armor
+    View: 57
+    Jobs:
+      All: true
+      Novice: false
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+  - Id: 20582
+    AegisName: C_T_Bear_Bag
+    Name: Costume Bear Backpack
+    Type: Armor
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+    EquipLevelMin: 1
+    View: 60
+  - Id: 20584
+    AegisName: C_Big_Foxtail
+    Name: Costume Fox Tail
+    Type: Armor
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+    EquipLevelMin: 1
+    View: 62
+  - Id: 20586
+    AegisName: C_Loli_Ruri_Moon
+    Name: "Costume: Loli Ruri's Crescent"
+    Type: Armor
+    View: 64
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+  - Id: 20588
+    AegisName: C_Nifl_Bloom
+    Name: Costume Broom of Witch
+    Type: Armor
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+    EquipLevelMin: 1
+    View: 65
+  - Id: 20589
+    AegisName: C_Gimmick_One_Feather
+    Name: Costume One Wing
+    Type: Armor
+    View: 66
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+  - Id: 20590
+    AegisName: C_Evil_Druid_Cross
+    Name: Costume Evil Druid Cross
+    Type: Armor
+    View: 67
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+  - Id: 20592
+    AegisName: C_Santa_Backpack
+    Name: Costume Santa's Pocket
+    Type: Armor
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+    EquipLevelMin: 1
+    View: 70
+  - Id: 20593
+    AegisName: C_Ice_Wing
+    Name: "Costume: Ice Wings"
+    Type: Armor
+    View: 71
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+  - Id: 20594
+    AegisName: C_Big_Ribbon_Cloak
+    Name: Costume Big Ribbon Manteau
+    Type: Armor
+    View: 76
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+  - Id: 20595
+    AegisName: C_School_Bag_RD_E
+    Name: Costume Novice Red Backpack
+    Type: Armor
+    View: 51
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+    Trade:
+      Override: 100
+      NoDrop: true
+      NoTrade: true
+      NoCart: true
+      NoStorage: true
+      NoGuildStorage: true
+      NoMail: true
+      NoAuction: true
+  - Id: 20597
+    AegisName: C_Evil_Scythe
+    Name: "Costume: Evil Scythe"
+    Type: Armor
+    View: 79
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+  - Id: 20598
+    AegisName: C_GiantCatBag_JP_BL
+    Name: Costume Giant Cat Bag
+    Type: Armor
+    View: 80
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+  - Id: 20599
+    AegisName: C_Sakura_Wing
+    Name: "Costume: Sakura Wings"
+    Type: Armor
+    View: 83
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+  - Id: 20600
+    AegisName: Fantastic_Aura
+    Name: Fantastic Aura
+    Type: Armor
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+    EquipLevelMin: 1
+    Script: |
+      /*TODO: View ID*/
+      bonus bUnbreakableHelm;    

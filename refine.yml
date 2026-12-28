@@ -55,7 +55,7 @@ Body:
             Chances:
               - Type: Normal
                 Rate: 10000
-                Price: 2000
+                Price: 1000000
                 Material: Elunium
               - Type: Enriched
                 Rate: 10000
@@ -66,7 +66,7 @@ Body:
             Chances:
               - Type: Normal
                 Rate: 10000
-                Price: 2000
+                Price: 1000000
                 Material: Elunium
               - Type: Enriched
                 Rate: 10000
@@ -77,7 +77,7 @@ Body:
             Chances:
               - Type: Normal
                 Rate: 10000
-                Price: 2000
+                Price: 1000000
                 Material: Elunium
               - Type: Enriched
                 Rate: 10000
@@ -88,7 +88,7 @@ Body:
             Chances:
               - Type: Normal
                 Rate: 10000
-                Price: 2000
+                Price: 1000000
                 Material: Elunium
               - Type: Enriched
                 Rate: 10000
@@ -99,7 +99,7 @@ Body:
             Chances:
               - Type: Normal
                 Rate: 6000
-                Price: 2000
+                Price: 1000000
                 Material: Elunium
                 BreakingRate: 10000
               - Type: Enriched
@@ -112,7 +112,7 @@ Body:
             Chances:
               - Type: Normal
                 Rate: 4000
-                Price: 2000
+                Price: 1000000
                 Material: Elunium
                 BreakingRate: 10000
               - Type: Enriched
@@ -125,7 +125,7 @@ Body:
             Chances:
               - Type: Normal
                 Rate: 4000
-                Price: 2000
+                Price: 1000000
                 Material: Elunium
                 BreakingRate: 10000
               - Type: Enriched
@@ -139,7 +139,7 @@ Body:
             Chances:
               - Type: Normal
                 Rate: 2000
-                Price: 2000
+                Price: 1000000
                 Material: Elunium
                 BreakingRate: 10000
               - Type: Enriched
@@ -153,7 +153,7 @@ Body:
             Chances:
               - Type: Normal
                 Rate: 2000
-                Price: 2000
+                Price: 1000000
                 Material: Elunium
                 BreakingRate: 10000
               - Type: Enriched
@@ -167,7 +167,7 @@ Body:
             Chances:
               - Type: Normal
                 Rate: 1000
-                Price: 2000
+                Price: 1000000
                 Material: Elunium
                 BreakingRate: 10000
               - Type: Enriched
@@ -184,7 +184,7 @@ Body:
             Chances:
               - Type: Normal
                 Rate: 10000
-                Price: 50
+                Price: 50000
                 Material: Phracon
               - Type: Enriched
                 Rate: 10000
@@ -195,7 +195,7 @@ Body:
             Chances:
               - Type: Normal
                 Rate: 10000
-                Price: 50
+                Price: 50000
                 Material: Phracon
               - Type: Enriched
                 Rate: 10000
@@ -206,7 +206,7 @@ Body:
             Chances:
               - Type: Normal
                 Rate: 10000
-                Price: 50
+                Price: 50000
                 Material: Phracon
               - Type: Enriched
                 Rate: 10000
@@ -217,7 +217,7 @@ Body:
             Chances:
               - Type: Normal
                 Rate: 10000
-                Price: 50
+                Price: 50000
                 Material: Phracon
               - Type: Enriched
                 Rate: 10000
@@ -228,7 +228,7 @@ Body:
             Chances:
               - Type: Normal
                 Rate: 10000
-                Price: 50
+                Price: 50000
                 Material: Phracon
               - Type: Enriched
                 Rate: 10000
@@ -239,7 +239,7 @@ Body:
             Chances:
               - Type: Normal
                 Rate: 10000
-                Price: 50
+                Price: 50000
                 Material: Phracon
               - Type: Enriched
                 Rate: 10000
@@ -250,7 +250,7 @@ Body:
             Chances:
               - Type: Normal
                 Rate: 10000
-                Price: 50
+                Price: 50000
                 Material: Phracon
               - Type: Enriched
                 Rate: 10000
@@ -263,7 +263,7 @@ Body:
             Chances:
               - Type: Normal
                 Rate: 6000
-                Price: 50
+                Price: 50000
                 Material: Phracon
                 BreakingRate: 10000
               - Type: Enriched
@@ -278,7 +278,7 @@ Body:
             Chances:
               - Type: Normal
                 Rate: 4000
-                Price: 50
+                Price: 50000
                 Material: Phracon
                 BreakingRate: 10000
               - Type: Enriched
@@ -293,7 +293,7 @@ Body:
             Chances:
               - Type: Normal
                 Rate: 2000
-                Price: 50
+                Price: 50000
                 Material: Phracon
                 BreakingRate: 10000
               - Type: Enriched
@@ -308,7 +308,7 @@ Body:
             Chances:
               - Type: Normal
                 Rate: 10000
-                Price: 200
+                Price: 100000
                 Material: Emveretarcon
               - Type: Enriched
                 Rate: 10000
@@ -319,7 +319,7 @@ Body:
             Chances:
               - Type: Normal
                 Rate: 10000
-                Price: 200
+                Price: 100000
                 Material: Emveretarcon
               - Type: Enriched
                 Rate: 10000
@@ -330,7 +330,7 @@ Body:
             Chances:
               - Type: Normal
                 Rate: 10000
-                Price: 200
+                Price: 100000
                 Material: Emveretarcon
               - Type: Enriched
                 Rate: 10000
@@ -341,7 +341,7 @@ Body:
             Chances:
               - Type: Normal
                 Rate: 10000
-                Price: 200
+                Price: 100000
                 Material: Emveretarcon
               - Type: Enriched
                 Rate: 10000
@@ -352,7 +352,7 @@ Body:
             Chances:
               - Type: Normal
                 Rate: 10000
-                Price: 200
+                Price: 100000
                 Material: Emveretarcon
               - Type: Enriched
                 Rate: 10000
@@ -363,7 +363,7 @@ Body:
             Chances:
               - Type: Normal
                 Rate: 10000
-                Price: 200
+                Price: 100000
                 Material: Emveretarcon
               - Type: Enriched
                 Rate: 10000
@@ -375,7 +375,7 @@ Body:
             Chances:
               - Type: Normal
                 Rate: 6000
-                Price: 200
+                Price: 100000
                 Material: Emveretarcon
                 BreakingRate: 10000
               - Type: Enriched
@@ -390,7 +390,7 @@ Body:
             Chances:
               - Type: Normal
                 Rate: 4000
-                Price: 200
+                Price: 100000
                 Material: Emveretarcon
                 BreakingRate: 10000
               - Type: Enriched
@@ -405,7 +405,7 @@ Body:
             Chances:
               - Type: Normal
                 Rate: 2000
-                Price: 200
+                Price: 100000
                 Material: Emveretarcon
                 BreakingRate: 10000
               - Type: Enriched
@@ -420,7 +420,7 @@ Body:
             Chances:
               - Type: Normal
                 Rate: 2000
-                Price: 200
+                Price: 100000
                 Material: Emveretarcon
                 BreakingRate: 10000
               - Type: Enriched
@@ -435,7 +435,7 @@ Body:
             Chances:
               - Type: Normal
                 Rate: 10000
-                Price: 5000
+                Price: 750000
                 Material: Oridecon
               - Type: Enriched
                 Rate: 10000
@@ -446,7 +446,7 @@ Body:
             Chances:
               - Type: Normal
                 Rate: 10000
-                Price: 5000
+                Price: 750000
                 Material: Oridecon
               - Type: Enriched
                 Rate: 10000
@@ -457,7 +457,7 @@ Body:
             Chances:
               - Type: Normal
                 Rate: 10000
-                Price: 5000
+                Price: 750000
                 Material: Oridecon
               - Type: Enriched
                 Rate: 10000
@@ -468,7 +468,7 @@ Body:
             Chances:
               - Type: Normal
                 Rate: 10000
-                Price: 5000
+                Price: 750000
                 Material: Oridecon
               - Type: Enriched
                 Rate: 10000
@@ -479,7 +479,7 @@ Body:
             Chances:
               - Type: Normal
                 Rate: 10000
-                Price: 5000
+                Price: 750000
                 Material: Oridecon
               - Type: Enriched
                 Rate: 10000
@@ -491,7 +491,7 @@ Body:
             Chances:
               - Type: Normal
                 Rate: 6000
-                Price: 5000
+                Price: 750000
                 Material: Oridecon
                 BreakingRate: 10000
               - Type: Enriched
@@ -505,7 +505,7 @@ Body:
             Chances:
               - Type: Normal
                 Rate: 5000
-                Price: 5000
+                Price: 750000
                 Material: Oridecon
                 BreakingRate: 10000
               - Type: Enriched
@@ -520,7 +520,7 @@ Body:
             Chances:
               - Type: Normal
                 Rate: 2000
-                Price: 5000
+                Price: 750000
                 Material: Oridecon
                 BreakingRate: 10000
               - Type: Enriched
@@ -535,7 +535,7 @@ Body:
             Chances:
               - Type: Normal
                 Rate: 2000
-                Price: 5000
+                Price: 750000
                 Material: Oridecon
                 BreakingRate: 10000
               - Type: Enriched
@@ -550,7 +550,7 @@ Body:
             Chances:
               - Type: Normal
                 Rate: 2000
-                Price: 5000
+                Price: 750000
                 Material: Oridecon
                 BreakingRate: 10000
               - Type: Enriched
@@ -566,7 +566,7 @@ Body:
             Chances:
               - Type: Normal
                 Rate: 10000
-                Price: 20000
+                Price: 750000
                 Material: Oridecon
               - Type: Enriched
                 Rate: 10000
@@ -577,7 +577,7 @@ Body:
             Chances:
               - Type: Normal
                 Rate: 10000
-                Price: 20000
+                Price: 750000
                 Material: Oridecon
               - Type: Enriched
                 Rate: 10000
@@ -588,7 +588,7 @@ Body:
             Chances:
               - Type: Normal
                 Rate: 10000
-                Price: 20000
+                Price: 750000
                 Material: Oridecon
               - Type: Enriched
                 Rate: 10000
@@ -599,7 +599,7 @@ Body:
             Chances:
               - Type: Normal
                 Rate: 10000
-                Price: 20000
+                Price: 750000
                 Material: Oridecon
               - Type: Enriched
                 Rate: 10000
@@ -611,7 +611,7 @@ Body:
             Chances:
               - Type: Normal
                 Rate: 6000
-                Price: 20000
+                Price: 750000
                 Material: Oridecon
                 BreakingRate: 10000
               - Type: Enriched
@@ -625,7 +625,7 @@ Body:
             Chances:
               - Type: Normal
                 Rate: 4000
-                Price: 20000
+                Price: 750000
                 Material: Oridecon
                 BreakingRate: 10000
               - Type: Enriched
@@ -639,7 +639,7 @@ Body:
             Chances:
               - Type: Normal
                 Rate: 4000
-                Price: 20000
+                Price: 750000
                 Material: Oridecon
                 BreakingRate: 10000
               - Type: Enriched
@@ -654,7 +654,7 @@ Body:
             Chances:
               - Type: Normal
                 Rate: 2000
-                Price: 20000
+                Price: 750000
                 Material: Oridecon
                 BreakingRate: 10000
               - Type: Enriched
@@ -669,7 +669,7 @@ Body:
             Chances:
               - Type: Normal
                 Rate: 2000
-                Price: 20000
+                Price: 750000
                 Material: Oridecon
                 BreakingRate: 10000
               - Type: Enriched
@@ -684,7 +684,7 @@ Body:
             Chances:
               - Type: Normal
                 Rate: 1000
-                Price: 20000
+                Price: 750000
                 Material: Oridecon
                 BreakingRate: 10000
               - Type: Enriched
