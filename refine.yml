@@ -549,7 +549,7 @@ Body:
             BlacksmithBlessingAmount: 4
             Chances:
               - Type: Normal
-                Rate: 2000
+                Rate: 1000
                 Price: 750000
                 Material: Oridecon
                 BreakingRate: 10000
