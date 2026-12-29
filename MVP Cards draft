@@ -115,25 +115,56 @@ identifiedDescriptionName = {
 },
 
 ============================================================
-02. Assassin Cross Card
+2. Assassin Cross Card
 ============================================================
-Enables the use of Level 3 Cloaking.
-Increases critical damage by 10%.
+Critical damage +10%.
+Has a 2% chance to autocast Lv. 1 Enchant Deadly Poison
+when dealing or receiving physical damage.
 
 [Every Refine Level]
-Increases critical damage by 2%.
-DEF -2.
+AGI +1.
+CRIT +2.
+HIT -5.
 
-[Refine Rate +7 or Higher]
-Increases movement speed while Cloaking by 10%.
+[Refine +7 or Higher]
+Movement speed while Cloaking +10%.
 
-[Refine Rate +9 or Higher]
-Increases critical damage by 10%.
+[Refine +9 or Higher]
+Critical damage +10%.
 Max HP -10%.
 
-Deadly Combo Card.
-Maximum Refine Scaling: +10.
+Enchant Deadly Poison Cooldown: 60s.
+Deadly Combo Card (Maximum 2 equipped).
 Card Limit: 1.
+
+Class: Card
+Compound on: Garment
+Weight: 1
+============================================================
+identifiedDescriptionName = {
+    "Critical damage +10%.",
+    "Has a 2% chance to autocast Lv. 1 Enchant Deadly Poison when dealing or receiving physical damage.",
+    " ",
+    "^0055FF[Every Refine Level]^000000",
+    "AGI +1.",
+    "CRIT +2.",
+    "^FF0000HIT -5.^000000",
+    " ",
+    "^0055FF[Refine +7 or Higher]^000000",
+    "Movement speed while Cloaking +10%.",
+    " ",
+    "^0055FF[Refine +9 or Higher]^000000",
+    "Critical damage +10%.",
+    "^FF0000Max HP -10%.^000000",
+    " ",
+    "^777777Enchant Deadly Poison Cooldown:^000000 60s.",
+    "^FF0000Deadly Combo Card (Maximum 2 equipped).^000000",
+    "^777777Card Limit:^000000 1.",
+    " ",
+    "Class: ^777777Card^000000",
+    "Compound on: ^777777Garment^000000",
+    "Weight: ^7777771^000000"
+},
 
 ============================================================
 03. Atroce Card
