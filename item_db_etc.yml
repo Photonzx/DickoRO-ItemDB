@@ -4399,7 +4399,7 @@ Body:
       BuyingStore: true
     Script: |
       bonus bMagicDamageReturn,50;
-  - Id: 4147
+    - Id: 4147
     AegisName: Baphomet_Card
     Name: Baphomet Card
     Type: Card
@@ -4407,11 +4407,33 @@ Body:
     Weight: 10
     Locations:
       Right_Hand: true
-    Flags:
-      BuyingStore: true
     Script: |
-      bonus bHit,-10;
+      // Card Limit: 1
+      if (isequippedcnt(4147) > 1)
+          end;
+
+      .@r = getrefine();
+
+      // Base Effect
       bonus bSplashRange,1;
+      bonus bHit,-10;
+
+      // Every Refine Level
+      bonus bBaseAtk,10*.@r;
+      bonus bHit,-2*.@r;
+
+      // Refine +7 or Higher
+      if (.@r >= 7) {
+          bonus bShortAtkRate,5;
+      }
+
+      // Refine +9 or Higher
+      if (.@r >= 9) {
+          bonus bHit,-30;
+
+          // Splash attack damage +15%.
+          // Requires custom source implementation.
+      }
   - Id: 4148
     AegisName: Pharaoh_Card
     Name: Pharaoh Card
@@ -7292,19 +7314,45 @@ Body:
     Script: |
       bonus bStr,getrefine()-6;
   - Id: 4359
-    AegisName: B_Eremes_Card
+    AegisName: Assassin_Cross_Card
     Name: Assassin Cross Card
     Type: Card
     Buy: 20
     Weight: 10
     Locations:
       Garment: true
-    Flags:
-      BuyingStore: true
     Script: |
-      skill "AS_CLOAKING",3;
-    UnEquipScript: |
-      sc_end SC_CLOAKING;
+      // Card Limit: 1
+      if (isequippedcnt(4359) > 1)
+          end;
+
+      .@r = getrefine();
+      if (.@r > 10)
+          .@r = 10;
+
+      // Base Effect
+      bonus bCritAtkRate,10;
+
+      // Enchant Deadly Poison: 2% chance when attacking
+      bonus5 bAutoSpell,"ASC_EDP",1,20,BF_WEAPON|BF_NORMAL|BF_SKILL,0;
+
+      // Enchant Deadly Poison: 2% chance when attacked
+      bonus5 bAutoSpellWhenHit,"ASC_EDP",1,20,BF_WEAPON|BF_NORMAL|BF_SKILL,0;
+
+      // Every Refine Level
+      bonus bAgi,.@r;
+      bonus bCritical,2*.@r;
+      bonus bHit,-5*.@r;
+
+      // Refine +7 or Higher
+      // Cloaking movement speed +10%.
+      // Requires additional status calculation logic.
+
+      // Refine +9 or Higher
+      if (.@r >= 9) {
+          bonus bCritAtkRate,10;
+          bonus bMaxHPrate,-10;
+      }
   - Id: 4360
     AegisName: Eremes_Card
     Name: Eremes Guile Card
@@ -8208,11 +8256,41 @@ Body:
     Weight: 10
     Locations:
       Right_Hand: true
-    Flags:
-      BuyingStore: true
     Script: |
-      bonus bBaseAtk,25;
-      autobonus "{ bonus bAspdRate,100; }",5,10000,0,"{ specialeffect2 EF_POTION_BERSERK; }";
+      // Card Limit: 1
+      if (isequippedcnt(4425) > 1)
+          end;
+
+      .@r = getrefine();
+      if (.@r > 10)
+          .@r = 10;
+
+      // Base Effect
+      bonus bBaseAtk,50;
+
+      // 2% chance to reduce attack delay by 50% for 10 seconds
+      autobonus "{ bonus bAspdRate,50; }",20,10000,BF_WEAPON|BF_NORMAL|BF_SHORT|BF_LONG,"{ specialeffect2 EF_POTION_BERSERK; }";
+
+      // Every Refine Level
+      bonus bBaseAtk,5*.@r;
+      bonus bFlee,-2*.@r;
+
+      // Refine +7 or Higher
+      if (.@r >= 7) {
+          bonus bCritical,10;
+      }
+
+      // Refine +9 or Higher
+      if (.@r >= 9) {
+          bonus bCritAtkRate,15;
+          bonus bFlee2,-10;
+      }
+
+      // Combo: Doppelganger Card
+      if (isequipped(4142)) {
+          bonus bCritAtkRate,10;
+          bonus bMaxHPrate,-10;
+      }
   - Id: 4426
     AegisName: Byorgue_Card
     Name: Byorgue Card
