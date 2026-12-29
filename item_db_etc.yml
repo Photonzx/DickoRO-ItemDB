@@ -5600,8 +5600,50 @@ Body:
     Flags:
       BuyingStore: true
     Script: |
+      // Card Limit: 1
+      if (isequippedcnt(4236) > 1)
+          end;
+
+      .@r = getrefine();
+      if (.@r > 10)
+          .@r = 10;
+
+      // Base Effect
       bonus bAllStats,1;
-      bonus3 bAutoSpellWhenHit,"PR_KYRIE",10,(30+70*(readparam(bInt)>=99));
+
+      // Kyrie Eleison Autocast Chance
+      .@rate = 30;
+
+      if (readparam(bInt) >= 99)
+          .@rate = 100;
+
+      // Every Refine Level
+      bonus bMaxHPrate,.@r;
+      bonus2 bSubEle,Ele_Fire,-.@r;
+
+      // Refine +7 or Higher
+      if (.@r >= 7) {
+          bonus bAllStats,2;
+      }
+
+      // Refine +9 or Higher
+      if (.@r >= 9) {
+          bonus bMaxHPrate,5;
+          bonus2 bSubEle,Ele_Fire,-15;
+          bonus5 bAutoSpellWhenHit,"PR_SANCTUARY",7,50,BF_WEAPON|BF_NORMAL|BF_SKILL,0;
+      }
+
+      // High Priest Exclusive Bonus
+      if (Class == Job_High_Priest) {
+          bonus bHealPower,10;
+          bonus bMaxSPrate,5;
+          bonus bUseSPrate,15;
+          bonus2 bSubRace,RC_DemiHuman,-5;
+          .@rate += 20;
+      }
+
+      // Kyrie Eleison Autocast
+      bonus5 bAutoSpellWhenHit,"PR_KYRIE",10,.@rate,BF_WEAPON|BF_NORMAL|BF_SKILL,0;
   - Id: 4237
     AegisName: Owl_Duke_Card
     Name: Owl Duke Card
