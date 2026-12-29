@@ -43,31 +43,76 @@ DEADLY COMBO CARD POOL (18)
 ============================================================
 01. Amon Ra Card
 ============================================================
+============================================================
+Amon Ra Card
+============================================================
 All Stats +1.
-When receiving physical damage, has a 3% chance of
-autocasting Level 10 Kyrie Eleison on the wearer.
+When receiving physical damage, has a 3% chance to
+autocast Lv. 10 Kyrie Eleison on the wearer.
+
 [Base INT >= 99]
-Increases the autocast chance to 10%.
+Increases Kyrie Eleison autocast chance to 10%.
 
 [Every Refine Level]
 Max HP +1%.
-Increases Fire property damage taken by 1%.
+Fire property damage taken +1%.
 
-[Refine Rate +7 or Higher]
+[Refine +7 or Higher]
 All Stats +2.
 
-[Refine Rate +9 or Higher]
+[Refine +9 or Higher]
 Max HP +5%.
-Increases Fire property damage taken by 15%.
+5% chance to autocast Lv. 7 Sanctuary at the wearer's
+location when receiving physical damage.
+Fire property damage taken +15%.
 
-[Combo: High Priest Card]
-Increases healing effectiveness by 10%.
-Reduces both cards' autocast chances by half.
+[High Priest Bonus]
+Healing effectiveness +10%.
+Max SP +5%.
+Kyrie Eleison autocast chance +2%.
+Skill SP consumption +15%.
+Damage taken from Demi-Humans +5%.
 
-Autocast Cooldown: 3 seconds.
 Deadly Combo Card.
-Maximum Refine Scaling: +10.
 Card Limit: 1.
+
+Class: Card
+Compound on: Footgear
+Weight: 1
+============================================================
+identifiedDescriptionName = {
+    "All Stats +1.",
+    "When receiving physical damage, has a 3% chance to autocast Lv. 10 Kyrie Eleison on the wearer.",
+    " ",
+    "^0055FF[Base INT >= 99]^000000",
+    "Increases Kyrie Eleison autocast chance to 10%.",
+    " ",
+    "^0055FF[Every Refine Level]^000000",
+    "Max HP +1%.",
+    "^FF0000Fire property damage taken +1%.^000000",
+    " ",
+    "^0055FF[Refine +7 or Higher]^000000",
+    "All Stats +2.",
+    " ",
+    "^0055FF[Refine +9 or Higher]^000000",
+    "Max HP +5%.",
+    "5% chance to autocast Lv. 7 Sanctuary at the wearer's location when receiving physical damage.",
+    "^FF0000Fire property damage taken +15%.^000000",
+    " ",
+    "^800080[High Priest Bonus]^000000",
+    "Healing effectiveness +10%.",
+    "Max SP +5%.",
+    "Kyrie Eleison autocast chance +2 percentage points.",
+    "^FF0000Skill SP consumption +15%.^000000",
+    "^FF0000Damage taken from Demi-Humans +5%.^000000",
+    " ",
+    "^FF0000Deadly Combo Card.^000000",
+    "^777777Card Limit:^000000 1.",
+    " ",
+    "Class: ^777777Card^000000",
+    "Compound on: ^777777Footgear^000000",
+    "Weight: ^7777771^000000"
+},
 
 ============================================================
 02. Assassin Cross Card
