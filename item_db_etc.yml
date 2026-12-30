@@ -4098,11 +4098,36 @@ Body:
     Weight: 10
     Locations:
       Shoes: true
-    Flags:
-      BuyingStore: true
     Script: |
-      bonus bMaxHPrate,-25;
+      if (isequippedcnt(4123) > 1)
+          end;
+
+      .@r = min(getrefine(),10);
+
       bonus bNoWalkDelay;
+      bonus bMaxHPrate,-20+(2*.@r);
+      bonus bMaxSPrate,-.@r;
+      bonus2 bSubEle,Ele_Fire,10+.@r;
+
+      if (.@r >= 7) {
+          bonus bMaxHPrate,5;
+      }
+
+      if (.@r >= 9) {
+          bonus bShortAtkRate,10;
+          bonus bHealPower2,-15;
+      }
+
+      if (BaseJob == Job_Knight) {
+          bonus2 bSkillAtk,"KN_BOWLINGBASH",20;
+          bonus2 bSkillAtk,"KN_PIERCE",20;
+      }
+
+      if (BaseJob == Job_Crusader) {
+          bonus bMaxHPrate,5;
+          bonus2 bSkillAtk,"CR_HOLYCROSS",15;
+          bonus2 bSkillAtk,"PA_SHIELDCHAIN",15;
+      }
   - Id: 4124
     AegisName: Medusa_Card
     Name: Medusa Card
@@ -4169,11 +4194,27 @@ Body:
     Weight: 10
     Locations:
       Left_Hand: true
-    Flags:
-      BuyingStore: true
     Script: |
-      bonus bNoMagicDamage,100;
-      bonus bUseSPrate,100;
+      if (isequippedcnt(4128) > 1)
+          end;
+
+      .@r = min(getrefine(),10);
+      .@magic = 40+(2*.@r);
+      .@sp = 50+(5*.@r);
+
+      if (.@r >= 7) {
+          .@magic += 5;
+      }
+
+      if (.@r >= 9) {
+          .@magic += 10;
+          bonus3 bSubRace,RC_All,-15,BF_WEAPON;
+      }
+
+      bonus bNoMagicDamage,.@magic;
+      bonus bUseSPrate,.@sp;
+// rAthena provides a GTB status immunity threshold in conf/battle/items.conf. To activate its status-blocking behavior at the card's base 40% resistance gtb_sc_immunity 40.
+      
   - Id: 4129
     AegisName: Baphomet__Card
     Name: Bapho Jr. Card
@@ -4218,14 +4259,32 @@ Body:
     Buy: 20
     Weight: 10
     Locations:
-      Head_Low: true
-      Head_Mid: true
       Head_Top: true
-    Flags:
-      BuyingStore: true
+      Head_Mid: true
+      Head_Low: true
     Script: |
+      .@r = min(getrefine(),10);
+      .@wind = 10+.@r;
+      .@fire = 10+.@r;
+      .@sp = 25+(2*.@r);
+
       bonus bNoGemStone;
-      bonus bUseSPrate,25;
+      bonus bMatk,5*.@r;
+
+      if (.@r >= 7) {
+          bonus bInt,5;
+          .@wind += 5;
+      }
+
+      if (.@r >= 9) {
+          bonus bMatkRate,5;
+          .@sp += 15;
+          .@fire += 10;
+      }
+
+      bonus2 bSubEle,Ele_Wind,.@wind;
+      bonus2 bSubEle,Ele_Fire,-.@fire;
+      bonus bUseSPrate,.@sp;
   - Id: 4133
     AegisName: Daydric_Card
     Name: Raydric Card
@@ -4238,18 +4297,32 @@ Body:
       BuyingStore: true
     Script: |
       bonus2 bSubEle,Ele_Neutral,20;
-  - Id: 4134
-    AegisName: Dracula_Card
-    Name: Dracula Card
+  - Id: 4137
+    AegisName: Drake_Card
+    Name: Drake Card
     Type: Card
     Buy: 20
     Weight: 10
     Locations:
       Right_Hand: true
-    Flags:
-      BuyingStore: true
     Script: |
-      bonus2 bSPDrainRate,100,5;
+      if (isequippedcnt(4137) > 1)
+          end;
+
+      .@r = min(getrefine(),10);
+
+      bonus bNoSizeFix;
+      bonus2 bAddSize,Size_All,.@r;
+      bonus bCritAtkRate,-.@r;
+
+      if (.@r >= 7) {
+          bonus2 bAddClass,Class_Boss,5;
+          bonus2 bAddSize,Size_All,5;
+          bonus bAspd,-2;
+      }
+
+      // Gold Room bonus:
+      // bonus2 bAddDamageClass,MONSTER_ID,50;
   - Id: 4135
     AegisName: Orc_Load_Card
     Name: Orc Lord Card
@@ -4415,10 +4488,25 @@ Body:
     Weight: 10
     Locations:
       Left_Hand: true
-    Flags:
-      BuyingStore: true
     Script: |
-      bonus bMagicDamageReturn,50;
+      if (isequippedcnt(4146) > 1)
+          end;
+
+      .@r = min(getrefine(),10);
+      .@reflect = 30+.@r;
+      .@penalty = .@r;
+
+      if (.@r >= 7) {
+          bonus bMdef,5;
+      }
+
+      if (.@r >= 9) {
+          .@reflect += 10;
+          .@penalty += 15;
+      }
+
+      bonus bMagicDamageReturn,.@reflect;
+      bonus bLongAtkDef,-.@penalty;
     - Id: 4147
     AegisName: Baphomet_Card
     Name: Baphomet Card
@@ -6050,27 +6138,40 @@ Body:
       BuyingStore: true
     Script: |
       bonus3 bAddMonsterDropItem,12029,RC_Plant,100;
-  - Id: 4263
+    - Id: 4263
     AegisName: Incant_Samurai_Card
-    Name: Samurai Spector Card
+    Name: Incantation Samurai Card
     Type: Card
     Buy: 20
     Weight: 10
     Locations:
       Right_Hand: true
-    Flags:
-      BuyingStore: true
     Script: |
-      bonus bIgnoreDefClass,Class_Normal;
-      bonus bHPrecovRate,-100;
-      bonus2 bHPLossRate,666,10000;
-    UnEquipScript: |
-      if (Hp <= 999 && !getmapflag(strcharinfo(3),mf_pvp) && !getmapflag(strcharinfo(3),mf_pvp_noparty) && !getmapflag(strcharinfo(3),mf_pvp_noguild)) {
-         heal (1-Hp),0;
+      if (isequippedcnt(4263) > 1)
+          end;
+
+      .@r = min(getrefine(),10);
+      .@damage = 10+.@r;
+      .@ignoredef = 40+(2*.@r);
+      .@penalty = 5+.@r;
+
+      bonus bNoRegen,1;
+
+      if (.@r >= 7) {
+          bonus bBaseAtk,30;
+          .@damage += 5;
+          .@ignoredef += 15;
+          .@penalty += 10;
       }
-      else {
-         heal -999,0;
-      }
+
+      bonus2 bAddClass,Class_All,.@damage;
+      bonus2 bIgnoreDefClassRate,Class_Normal,.@ignoredef;
+      bonus3 bSubRace,RC_All,-.@penalty,BF_WEAPON;
+
+      // Gold Room bonus
+      // Replace "gold_room" with the actual map name.
+      if (strcharinfo(3) == "gold_room")
+          bonus bAspdRate,100;
   - Id: 4264
     AegisName: Wind_Ghost_Card
     Name: Wind Ghost Card
@@ -6954,15 +7055,37 @@ Body:
     Buy: 20
     Weight: 10
     Locations:
-      Head_Low: true
-      Head_Mid: true
       Head_Top: true
-    Flags:
-      BuyingStore: true
+      Head_Mid: true
+      Head_Low: true
     Script: |
-      bonus bInt,3;
+      if (isequippedcnt(4330) > 1)
+          end;
+
+      .@r = min(getrefine(),10);
+      .@magic = .@r;
+      .@physical = .@r;
+
+      bonus bInt,5;
       bonus2 bResEff,Eff_Blind,10000;
       bonus2 bResEff,Eff_Curse,10000;
+
+      bonus bMatk,5*.@r;
+      bonus bMdef,.@r;
+
+      if (.@r >= 7) {
+          bonus2 bResEff,Eff_Silence,10000;
+          bonus bMaxSPrate,-10;
+      }
+
+      if (.@r >= 9) {
+          .@magic += 10;
+          .@physical += 5;
+          bonus2 bResEff,Eff_Stone,5000;
+      }
+
+      bonus bMagicAtkDef,.@magic;
+      bonus3 bSubRace,RC_All,-.@physical,BF_WEAPON;
   - Id: 4331
     AegisName: Heater_Card
     Name: Heater Card
@@ -7163,31 +7286,44 @@ Body:
       bonus2 bSkillAtk,"WZ_VERMILION",5;
     UnEquipScript: |
       heal 0,-50;
-  - Id: 4352
-    AegisName: B_Ygnizem_Card
-    Name: Boss Egnigem Cenia Card
+  - Id: 4346
+    AegisName: Ygnizem_Card
+    Name: Egnigem Cenia Card
     Type: Card
     Buy: 20
     Weight: 10
     Locations:
-      Shoes: true
+      Armor: false
+      Both_Accessory: false
+      Garment: true
     Script: |
-      .@r = min(getrefine(),10);
-      .@interval = (.@r >= 7) ? 6000 : 10000;
+      if (isequippedcnt(4346) > 1)
+          end;
 
-      bonus bMaxHPrate,10;
-      bonus bMaxSPrate,10;
+      .@int = readparam(bInt);
+      .@scale = min(.@int/25,10);
 
-      bonus2 bRegenPercentHP,1,.@interval;
-      bonus2 bRegenPercentSP,1,.@interval;
+      bonus bStr,.@int/18;
+      bonus bBaseAtk,3*.@scale;
+      bonus bMatk,3*.@scale;
+      bonus bDef,-.@scale;
+      bonus bMdef,-.@scale;
 
-      bonus bCritDefRate,.@r;
-      bonus bSPrecovRate,-(2*.@r);
+      if (.@int >= 150) {
+          bonus bAllStats,2;
+      }
 
-      if (.@r >= 9) {
-          bonus bMaxHPrate,5;
-          bonus bMaxSPrate,5;
-          bonus bHealPower2,-15;
+      if (.@int > 250) {
+          bonus bAtkRate,5;
+          bonus bMatkRate,5;
+          bonus bMaxSPrate,-10;
+      }
+
+      if (BaseJob == Job_Crusader) {
+          bonus bMaxHPrate,3;
+          bonus bMaxSPrate,3;
+          bonus2 bRegenPercentHP,5,10000;
+          bonus2 bRegenPercentSP,5,10000;
       }
   - Id: 4347
     AegisName: Armaia_Card
@@ -7634,13 +7770,37 @@ Body:
     Weight: 10
     Locations:
       Shoes: true
-    Flags:
-      BuyingStore: true
     Script: |
-      bonus bMaxHPrate,-40;
+      if (isequippedcnt(4376) > 1)
+          end;
+
+      .@r = getrefine();
+
       bonus bMaxSPrate,50;
-      bonus2 bAddMonsterDropItem,513,200;
-      bonus2 bAddItemHealRate,513,100;
+      bonus bMaxHPrate,-25;
+
+      if (.@r >= 7) {
+          bonus bUseSPrate,-10;
+          bonus2 bSubEle,Ele_Fire,10;
+          bonus2 bSubEle,Ele_Water,10;
+          bonus2 bSubEle,Ele_Wind,10;
+          bonus2 bSubEle,Ele_Earth,10;
+      }
+
+      if (.@r >= 9) {
+          bonus bMaxSPrate,15;
+          bonus bMaxHPrate,-15;
+      }
+
+      if (BaseJob == Job_Alchemist) {
+          bonus bInt,5;
+
+          if (.@r >= 9) {
+              bonus2 bSkillAtk,"CR_ACIDDEMONSTRATION",15;
+              bonus2 bSkillHeal,"AM_POTIONPITCHER",20;
+              bonus2 bSkillHeal,"CR_SLIMPITCHER",20;
+          }
+      }
   - Id: 4377
     AegisName: Green_Iguana_Card
     Name: Grove Card
@@ -8087,13 +8247,51 @@ Body:
     Weight: 10
     Locations:
       Armor: true
-    Flags:
-      BuyingStore: true
     Script: |
-      bonus2 bAddEle,Ele_Holy,40;
-      bonus2 bAddEle,Ele_Dark,40;
-      bonus2 bAddRace,RC_Angel,40;
-      bonus2 bAddRace,RC_Demon,40;
+      if (isequippedcnt(4408) > 1)
+          end;
+
+      .@r = min(getrefine(),10);
+      .@damage = 25+(2*.@r);
+      .@penalty = .@r;
+
+      if (.@r >= 7) {
+          bonus bAtkRate,5;
+          bonus bMatkRate,5;
+      }
+
+      if (.@r >= 9) {
+          .@damage += 10;
+          .@penalty += 15;
+      }
+
+      // Physical damage against designated properties
+      bonus2 bAddEle,Ele_Holy,.@damage;
+      bonus2 bAddEle,Ele_Dark,.@damage;
+
+      // Magical damage against designated properties
+      bonus2 bMagicAddEle,Ele_Holy,.@damage;
+      bonus2 bMagicAddEle,Ele_Dark,.@damage;
+
+      // Physical damage against designated races
+      bonus2 bAddRace,RC_Angel,.@damage;
+      bonus2 bAddRace,RC_Demon,.@damage;
+
+      // Magical damage against designated races
+      bonus2 bMagicAddRace,RC_Angel,.@damage;
+      bonus2 bMagicAddRace,RC_Demon,.@damage;
+
+      // Increased damage taken from designated races
+      bonus2 bSubRace,RC_Angel,-.@penalty;
+      bonus2 bSubRace,RC_Demon,-.@penalty;
+
+      // Increased physical damage taken from designated properties
+      bonus2 bSubDefEle,Ele_Holy,-.@penalty;
+      bonus2 bSubDefEle,Ele_Dark,-.@penalty;
+
+      // Increased magical damage taken from designated properties
+      bonus2 bMagicSubDefEle,Ele_Holy,-.@penalty;
+      bonus2 bMagicSubDefEle,Ele_Dark,-.@penalty;
   - Id: 4409
     AegisName: Agav_Card
     Name: Agav Card
@@ -8421,13 +8619,30 @@ Body:
     Weight: 10
     Locations:
       Both_Accessory: true
-    Flags:
-      BuyingStore: true
     Script: |
-      bonus bBaseAtk,(JobLevel/10);
-      bonus bCritical,(JobLevel/10);
-      bonus bHit,(JobLevel/10);
-      bonus3 bAutoSpellWhenHit,"NPC_EARTHQUAKE",2,10;
+      .@str = readparam(bStr);
+      .@scale = min(.@str/25,10);
+      .@job = JobLevel/10;
+      .@chance = 10;
+      .@water = .@scale;
+
+      bonus bBaseAtk,3*.@job;
+      bonus bCritical,.@job;
+      bonus bHit,2*.@job;
+
+      bonus bBaseAtk,5*.@scale;
+      bonus bCritical,.@scale;
+
+      if (.@str >= 150)
+          bonus2 bSubEle,Ele_Fire,5;
+
+      if (.@str > 250) {
+          .@chance = 20;
+          .@water += 15;
+      }
+
+      bonus2 bSubEle,Ele_Water,-.@water;
+      bonus5 bAutoSpellWhenHit,"NPC_EARTHQUAKE",2,.@chance,BF_WEAPON,0;
   - Id: 4431
     AegisName: Kasa_Card
     Name: Kasa Card
@@ -8597,14 +8812,30 @@ Body:
     Weight: 10
     Locations:
       Shoes: true
-    Flags:
-      BuyingStore: true
     Script: |
+      if (isequippedcnt(4441) > 1)
+          end;
+
+      .@r = min(getrefine(),10);
+      .@damage = 25+(2*.@r);
+      .@sp = 30+.@r;
+
       bonus bMatkRate,10;
-      bonus bMaxSPrate,-50;
-      bonus2 bMagicAddRace,RC_Angel,50;
-      bonus2 bMagicAddRace,RC_DemiHuman,50;
-      bonus2 bMagicAddRace,RC_Player_Human,50;
+
+      if (.@r >= 9) {
+          .@damage += 10;
+          .@sp += 15;
+
+          bonus2 bIgnoreMdefRaceRate,RC_DemiHuman,10;
+          bonus2 bIgnoreMdefRaceRate,RC_Player_Human,10;
+          bonus2 bIgnoreMdefRaceRate,RC_Angel,10;
+      }
+
+      bonus2 bMagicAddRace,RC_DemiHuman,.@damage;
+      bonus2 bMagicAddRace,RC_Player_Human,.@damage;
+      bonus2 bMagicAddRace,RC_Angel,.@damage;
+
+      bonus bMaxSPrate,-.@sp;
   - Id: 4442
     AegisName: Tatacho_Card
     Name: Tatacho Card
