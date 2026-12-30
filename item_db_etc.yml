@@ -4344,10 +4344,25 @@ Body:
     Weight: 10
     Locations:
       Right_Hand: true
-    Flags:
-      BuyingStore: true
     Script: |
-      bonus bAspdRate,10;
+      if (isequippedcnt(4142) > 1)
+          end;
+
+      .@r = min(getrefine(),10);
+
+      bonus bAspdRate,75;
+      bonus bBaseAtk,3*.@r;
+      bonus bMatk,3*.@r;
+      bonus bMdef,-.@r;
+
+      if (.@r >= 7) {
+          bonus bAgi,5;
+      }
+
+      if (.@r >= 9) {
+          bonus bAspdRate,25;
+          bonus bUseSPrate,20;
+      }
   - Id: 4143
     AegisName: Orc_Hero_Card
     Name: Orc Hero Card
@@ -4383,10 +4398,15 @@ Body:
     Weight: 10
     Locations:
       Both_Accessory: true
-    Flags:
-      BuyingStore: true
     Script: |
-      bonus bCastrate,-30;
+      bonus bInt,5;
+      bonus2 bMagicAddRace,RC_All,10;
+      bonus bUseSPrate,15;
+      if (readparam(bInt) > 250) {
+          bonus bMatkRate,5;
+          bonus2 bMagicAddRace,RC_All,5;
+          bonus bDelayrate,10;
+      }
   - Id: 4146
     AegisName: Maya_Card
     Name: Maya Card
@@ -4714,10 +4734,23 @@ Body:
     Weight: 10
     Locations:
       Shoes: true
-    Flags:
-      BuyingStore: true
     Script: |
-      bonus3 bAutoSpellWhenHit,"WZ_METEOR",5,100;
+      if (isequippedcnt(4168) > 1)
+          end;
+
+      .@r = min(getrefine(),10);
+      .@chance = (.@r >= 7) ? 70 : 50;
+
+      bonus bMatk,30;
+      bonus5 bAutoSpellWhenHit,"WZ_METEOR",5,.@chance,BF_WEAPON,1;
+
+      bonus2 bMagicAtkEle,Ele_Fire,2*.@r;
+      bonus2 bSubEle,Ele_Water,-2*.@r;
+
+      if (.@r >= 9) {
+          bonus2 bMagicAtkEle,Ele_Fire,10;
+          bonus2 bSubEle,Ele_Water,-20;
+      }
   - Id: 4169
     AegisName: Dark_Illusion_Card
     Name: Dark Illusion Card
@@ -7130,18 +7163,32 @@ Body:
       bonus2 bSkillAtk,"WZ_VERMILION",5;
     UnEquipScript: |
       heal 0,-50;
-  - Id: 4346
-    AegisName: Ygnizem_Card
-    Name: Egnigem Cenia Card
+  - Id: 4352
+    AegisName: B_Ygnizem_Card
+    Name: Boss Egnigem Cenia Card
     Type: Card
     Buy: 20
     Weight: 10
     Locations:
-      Armor: true
-    Flags:
-      BuyingStore: true
+      Shoes: true
     Script: |
-      bonus bStr,readparam(bInt)/18;
+      .@r = min(getrefine(),10);
+      .@interval = (.@r >= 7) ? 6000 : 10000;
+
+      bonus bMaxHPrate,10;
+      bonus bMaxSPrate,10;
+
+      bonus2 bRegenPercentHP,1,.@interval;
+      bonus2 bRegenPercentSP,1,.@interval;
+
+      bonus bCritDefRate,.@r;
+      bonus bSPrecovRate,-(2*.@r);
+
+      if (.@r >= 9) {
+          bonus bMaxHPrate,5;
+          bonus bMaxSPrate,5;
+          bonus bHealPower2,-15;
+      }
   - Id: 4347
     AegisName: Armaia_Card
     Name: Armeyer Dinze Card
@@ -7732,12 +7779,27 @@ Body:
     Weight: 10
     Locations:
       Armor: true
-    Flags:
-      BuyingStore: true
     Script: |
-      bonus bMdef,-20;
+      if (isequippedcnt(4386) > 1)
+          end;
+
+      .@r = min(getrefine(),7);
+      .@magic = .@r;
+      .@physical = .@r;
+      .@chance = 20;
+
       bonus2 bResEff,Eff_Freeze,10000;
-      bonus5 bAutoSpellWhenHit,"SA_LANDPROTECTOR",1,70,BF_MAGIC,0;
+      bonus bMdef,-10;
+
+      if (.@r >= 7) {
+          .@magic += 5;
+          .@physical += 10;
+          .@chance = 50;
+      }
+
+      bonus bMagicAtkDef,.@magic;
+      bonus3 bSubRace,RC_All,-.@physical,BF_WEAPON;
+      bonus5 bAutoSpellWhenHit,"SA_LANDPROTECTOR",1,.@chance,BF_MAGIC,0;
   - Id: 4387
     AegisName: Ancient_Mimic_Card
     Name: Ancient Mimic Card
