@@ -1,25 +1,6 @@
 CUSTOM MVP & LEGENDARY CARD DESCRIPTIONS
 60 cards - consolidated balance design
 
-GENERAL BALANCE RULES
-- All per-refine bonuses and penalties stop scaling at +10.
-- Each +7 and +9 milestone applies at or above its threshold.
-- Bonuses and penalties are cumulative unless an effect explicitly
-  replaces a value, such as an autocast chance or recovery interval.
-- Refinement refers to the compounded item unless another equipment
-  slot is specified. For the accessory-linked effects, use the
-  designated equipped weapon, armor, upper headgear, or footgear.
-- Only one copy of each card may be equipped.
-- A maximum of two Deadly Combo Cards may be equipped at once.
-- Ordinary autocasts and indicated status effects use a 3-second
-  internal cooldown; powerful autocasts use 10 seconds as stated.
-- Each card combo bonus applies once, even when listed on both cards.
-- Reflected damage cannot trigger another reflection.
-- Boitata and Gloom Under Night designated race/property bonuses
-  apply only once per attack if both classifications match.
-- Existing server combat caps, status immunities and equipment
-  protection rules still apply.
-
 DEADLY COMBO CARD POOL (18)
 - Amon Ra Card
 - Assassin Cross Card
@@ -43,98 +24,10 @@ DEADLY COMBO CARD POOL (18)
 ============================================================
 01. Amon Ra Card
 ============================================================
-============================================================
-Amon Ra Card
-============================================================
-identifiedDescriptionName = {
-    "All Stats +1.",
-    "When receiving physical damage, has a 3% chance to autocast Lv. 10 Kyrie Eleison on the wearer.",
-    " ",
-    "^0055FF[Base INT >= 99]^000000",
-    "Increases Kyrie Eleison autocast chance to 10%.",
-    " ",
-    "^0055FF[Every Refine Level]^000000",
-    "Max HP +1%.",
-    "^FF0000Fire property damage taken +1%.^000000",
-    " ",
-    "^0055FF[Refine +7 or Higher]^000000",
-    "All Stats +2.",
-    " ",
-    "^0055FF[Refine +9 or Higher]^000000",
-    "Max HP +5%.",
-    "5% chance to autocast Lv. 7 Sanctuary at the wearer's location when receiving physical damage.",
-    "^FF0000Fire property damage taken +15%.^000000",
-    " ",
-    "^800080[High Priest Bonus]^000000",
-    "Healing effectiveness +10%.",
-    "Max SP +5%.",
-    "Kyrie Eleison autocast chance +2 percentage points.",
-    "^FF0000Skill SP consumption +15%.^000000",
-    "^FF0000Damage taken from Demi-Humans +5%.^000000",
-    " ",
-    "^FF0000Deadly Combo Card.^000000",
-    "^777777Card Limit:^000000 1.",
-    " ",
-    "Class: ^777777Card^000000",
-    "Compound on: ^777777Footgear^000000",
-    "Weight: ^7777771^000000"
-},
-
-============================================================
 2. Assassin Cross Card
-============================================================
-identifiedDescriptionName = {
-    "Critical damage +10%.",
-    "Has a 2% chance to autocast Lv. 1 Enchant Deadly Poison when dealing or receiving physical damage.",
-    " ",
-    "^0055FF[Every Refine Level]^000000",
-    "AGI +1.",
-    "CRIT +2.",
-    "^FF0000HIT -5.^000000",
-    " ",
-    "^0055FF[Refine +7 or Higher]^000000",
-    "Movement speed while Cloaking +10%.",
-    " ",
-    "^0055FF[Refine +9 or Higher]^000000",
-    "Critical damage +10%.",
-    "^FF0000Max HP -10%.^000000",
-    " ",
-    "^777777Enchant Deadly Poison Cooldown:^000000 60s.",
-    "^FF0000Deadly Combo Card (Maximum 2 equipped).^000000",
-    "^777777Card Limit:^000000 1.",
-    " ",
-    "Class: ^777777Card^000000",
-    "Compound on: ^777777Garment^000000",
-    "Weight: ^7777771^000000"
-},
 
 ============================================================
 03. Atroce Card
-============================================================
-ATK +50.
-When performing normal physical attacks, has a 2%
-chance of reducing attack delay by 50% for 10
-seconds.
-
-[Every Refine Level]
-ATK +5.
-FLEE -2.
-
-[Refine Rate +7 or Higher]
-CRIT +10.
-
-[Refine Rate +9 or Higher]
-Increases critical damage by 15%.
-Perfect Dodge -10.
-
-[Combo: Doppelganger Card]
-Increases critical damage by 10%.
-Max HP -10%.
-
-Effect does not stack with itself.
-Internal Cooldown: 10 seconds.
-Maximum Refine Scaling: +10.
-Card Limit: 1.
 
 ============================================================
 04. Baphomet Card
