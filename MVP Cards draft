@@ -1,0 +1,1363 @@
+CUSTOM MVP & LEGENDARY CARD DESCRIPTIONS
+60 cards - consolidated balance design
+
+DEADLY COMBO CARD POOL (18)
+- Amon Ra Card
+- Assassin Cross Card
+- Detardeurus Card
+- Fallen Bishop Hibram Card
+- Golden Thief Bug Card
+- High Priest Card
+- High Wizard Card
+- Kiel-D-01 Card
+- Lord Knight Card
+- Maya Card
+- Memory of Thanatos Card
+- Nidhoggur Shadow Card
+- Orc Lord Card
+- Professor Celia Card
+- Randgris Card
+- Stalker Gertie Card
+- Tao Gunka Card
+- Whitesmith Card
+
+============================================================
+01. Amon Ra Card
+============================================================
+2. Assassin Cross Card
+
+============================================================
+03. Atroce Card
+
+============================================================
+04. Baphomet Card
+============================================================
+Normal melee physical attacks deal splash damage
+within a 3x3 area around the target.
+HIT -10.
+
+[Every Refine Level]
+ATK +10.
+HIT -2.
+
+[Refine Rate +7 or Higher]
+Increases melee physical damage by 5%.
+
+[Refine Rate +9 or Higher]
+Increases splash attack damage by 15%.
+HIT -30.
+
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+05. Beelzebub Card
+============================================================
+Reduces variable casting time by 20%.
+
+[Every Upper Headgear Refine Level]
+Reduces variable casting time by 1%.
+Increases SP consumption by 2%.
+
+[Upper Headgear Refine Rate +7 or Higher]
+MATK +5%.
+
+[Upper Headgear Refine Rate +9 or Higher]
+Reduces variable casting time by 5%.
+Increases after-cast delay by 10%.
+
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+06. Boitata Card
+============================================================
+Increases physical damage against Brute and Insect
+race monsters by 25%.
+Increases physical damage against Wind and Earth
+property monsters by 25%.
+
+[Every Refine Level]
+Increases damage against the designated races and
+properties by 2%.
+Increases Fire property damage taken by 1%.
+
+[Refine Rate +7 or Higher]
+Increases ranged physical damage by 5%.
+
+[Refine Rate +9 or Higher]
+Increases damage against the designated races and
+properties by 10%.
+Increases Fire and Water property damage taken by
+10%.
+
+Designated-target bonuses apply once per attack.
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+07. Boss Egnigem Cenia Card
+============================================================
+Max HP and Max SP +10%.
+Recovers 1% of Max HP and Max SP every 10 seconds.
+
+[Every Refine Level]
+Reduces critical damage taken by 1%.
+Reduces natural SP recovery by 2%.
+
+[Refine Rate +7 or Higher]
+Reduces the recovery interval to 8 seconds.
+
+[Refine Rate +9 or Higher]
+Max HP and Max SP +5%.
+Reduces incoming healing effectiveness by 15%.
+
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+08. Champion Chen Card
+============================================================
+ATK +7%.
+When receiving physical damage, has a 3% chance of
+autocasting Level 5 Investigate on the attacker.
+[Base AGI >= 110]
+ATK +5%.
+
+[Every Refine Level]
+ATK +5.
+Max SP -1%.
+
+[Refine Rate +7 or Higher]
+Increases Finger Offensive damage by 10%.
+
+[Refine Rate +9 or Higher]
+Increases Investigate damage by 20%.
+Increases SP consumption by 15%.
+
+Autocast Cooldown: 3 seconds.
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+09. Clown Alphoccio Card
+============================================================
+When compounded on a Musical Instrument or Whip
+class weapon, enables the use of Level 10 Poem of
+Bragi.
+FLEE +20.
+[Base VIT >= 110]
+FLEE +20.
+
+[Every Refine Level]
+Increases Arrow Vulcan damage by 3%.
+DEF -2.
+
+[Refine Rate +7 or Higher]
+Max HP +5%.
+
+[Refine Rate +9 or Higher]
+Increases Arrow Vulcan damage by 15%.
+Increases SP consumption by 20%.
+
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+10. Creator Flamel Card
+============================================================
+CRIT +20.
+When receiving physical damage, has a 3% chance of
+autocasting Level 5 Acid Terror on the attacker.
+[Base STR >= 110]
+CRIT +20.
+
+[Every Refine Level]
+Increases Acid Terror damage by 3%.
+Max HP -1%.
+
+[Refine Rate +7 or Higher]
+INT +5.
+
+[Refine Rate +9 or Higher]
+Increases Acid Demonstration damage by 10%.
+Increases ranged physical damage taken by 10%.
+
+Autocast Cooldown: 3 seconds.
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+11. Dark Lord Card
+============================================================
+MATK +30.
+When receiving physical damage, has a 5% chance of
+autocasting Level 5 Meteor Storm.
+
+[Every Refine Level]
+Increases Fire property magic damage by 2%.
+Increases Water property damage taken by 2%.
+
+[Refine Rate +7 or Higher]
+Increases the autocast chance to 7%.
+
+[Refine Rate +9 or Higher]
+Increases Fire property magic damage by 10%.
+Increases Water property damage taken by 20%.
+
+[Combo: Dark Illusion Card]
+Max HP and Max SP +10%.
+Reduces variable casting time by 5%.
+Increases Water property damage taken by 5%.
+
+Autocast Cooldown: 3 seconds.
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+12. Detardeurus Card
+============================================================
+Grants immunity to Freeze.
+MDEF -10.
+When receiving magical damage, has a 2% chance of
+autocasting Level 1 Land Protector around the
+wearer.
+
+[Every Refine Level]
+Reduces magical damage taken by 1%.
+Increases physical damage taken by 1%.
+
+[Refine Rate +7 or Higher]
+Reduces magical damage taken by 5%.
+
+[Refine Rate +9 or Higher]
+Increases the autocast chance to 5%.
+Increases physical damage taken by 10%.
+
+Autocast Cooldown: 10 seconds.
+Deadly Combo Card.
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+13. Doppelganger Card
+============================================================
+Reduces attack delay by 15%.
+
+[Every Refine Level]
+Reduces attack delay by 2%.
+MDEF -1.
+
+[Refine Rate +7 or Higher]
+AGI +5.
+
+[Refine Rate +9 or Higher]
+ASPD +1.
+Increases skill SP consumption by 20%.
+
+[Combo: Atroce Card]
+Increases critical damage by 10%.
+Max HP -10%.
+
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+14. Dracula Card
+============================================================
+When performing normal physical attacks, has a 10%
+chance of absorbing 5% of the damage dealt as SP.
+
+[Every Refine Level]
+Increases SP absorption amount by 0.5 percentage
+points.
+Max HP -1%.
+
+[Refine Rate +7 or Higher]
+Max SP +5%.
+
+[Refine Rate +9 or Higher]
+Increases SP absorption chance to 15%.
+Disables natural HP recovery.
+
+[Combo: Sniper Card]
+Increases HP and SP absorption amounts by 5
+percentage points.
+Increases SP consumption by 25%.
+
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+15. Drake Card
+============================================================
+Nullifies weapon size damage penalties.
+
+[Every Refine Level]
+Increases physical damage against all sizes by 1%.
+Reduces critical damage by 1%.
+
+[Refine Rate +7 or Higher]
+Increases physical damage against Boss monsters by
+5%.
+
+[Refine Rate +9 or Higher]
+Increases physical damage against all sizes by 5%.
+ASPD -2.
+
+[Gold Room]
+Increases physical damage against designated Gold
+Room monsters by 50%.
+
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+16. Eddga Card
+============================================================
+Grants permanent Endure status.
+Max HP -20%.
+
+[Every Refine Level]
+STR +1.
+Max SP -1%.
+
+[Refine Rate +7 or Higher]
+Max HP +5%.
+
+[Refine Rate +9 or Higher]
+Increases melee physical damage by 10%.
+Reduces incoming healing effectiveness by 15%.
+
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+17. Egnigem Cenia Card
+============================================================
+For every 18 points of base INT:
+STR +1.
+
+[Every Refine Level]
+ATK +3.
+MATK +3.
+DEF -1.
+MDEF -1.
+
+[Refine Rate +7 or Higher]
+All Stats +2.
+
+[Refine Rate +9 or Higher]
+ATK +5%.
+MATK +5%.
+Max SP -10%.
+
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+18. Entweihen Crothen Card
+============================================================
+MATK +100.
+
+[Every Refine Level]
+MATK +10.
+Increases SP consumption by 2%.
+
+[Refine Rate +7 or Higher]
+INT +3.
+
+[Refine Rate +9 or Higher]
+MATK +10%.
+Increases SP consumption by 20%.
+
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+19. Evil Snake Lord Card
+============================================================
+INT +3.
+Grants immunity to Blind and Curse.
+
+[Every Refine Level]
+MDEF +1.
+Increases Ghost property magic damage by 1%.
+Increases Holy property damage taken by 1%.
+
+[Refine Rate +7 or Higher]
+Increases Ghost property magic damage by 5%.
+
+[Refine Rate +9 or Higher]
+Increases Ghost property magic damage by 10%.
+Increases Holy property damage taken by 15%.
+
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+20. Fallen Bishop Hibram Card
+============================================================
+MATK +10%.
+Max SP -30%.
+Increases magical damage against Demi-Human and
+Angel race monsters by 25%.
+
+[Every Refine Level]
+Increases magical damage against Demi-Human and
+Angel race monsters by 2%.
+Max SP -1%.
+
+[Refine Rate +7 or Higher]
+MATK +5%.
+
+[Refine Rate +9 or Higher]
+Increases magical damage against Demi-Human and
+Angel race monsters by 10%.
+Max SP -15%.
+
+Deadly Combo Card.
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+21. Gloom Under Night Card
+============================================================
+Increases physical and magical damage against Holy
+and Shadow property monsters by 25%.
+Increases physical and magical damage against Angel
+and Demon race monsters by 25%.
+
+[Every Refine Level]
+Increases damage against the designated races and
+properties by 2%.
+Increases damage taken from the designated races and
+properties by 1%.
+
+[Refine Rate +7 or Higher]
+ATK +5%.
+MATK +5%.
+
+[Refine Rate +9 or Higher]
+Increases damage against the designated races and
+properties by 10%.
+Increases damage taken from the designated races and
+properties by 15%.
+
+Designated-target bonuses apply once per attack.
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+22. Golden Queen Scaraba Card
+============================================================
+DEF +10.
+Reduces physical damage taken from PvE monsters by
+10%.
+
+[Every Refine Level]
+Reduces physical damage taken from PvE monsters by
+1%.
+Increases magical damage taken by 1%.
+
+[Refine Rate +7 or Higher]
+Max HP +5%.
+
+[Refine Rate +9 or Higher]
+Reduces physical damage taken from PvE monsters by
+5%.
+Increases magical damage taken by 15%.
+
+[Combo: Queen Scaraba Card]
+Max HP and Max SP +10%.
+DEF +20.
+Reduces movement speed by 5%.
+
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+23. Golden Thief Bug Card
+============================================================
+Reduces magical damage taken by 40%.
+Nullifies supportive spells received from other
+players.
+Increases SP consumption by 50%.
+
+[Every Refine Level]
+Reduces magical damage taken by 2%.
+Increases SP consumption by 5%.
+
+[Refine Rate +7 or Higher]
+Reduces magical damage taken by 5%.
+
+[Refine Rate +9 or Higher]
+Reduces magical damage taken by 10%.
+Increases physical damage taken by 15%.
+
+Deadly Combo Card.
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+24. Gypsy Trentini Card
+============================================================
+When compounded on a Whip or Musical Instrument
+class weapon, enables the use of Level 10 Fortune's
+Kiss.
+FLEE +20.
+[Base VIT >= 110]
+FLEE +20.
+
+[Every Refine Level]
+Increases Arrow Vulcan damage by 3%.
+Max HP -1%.
+
+[Refine Rate +7 or Higher]
+CRIT +10.
+
+[Refine Rate +9 or Higher]
+Increases critical damage by 15%.
+Max HP -10%.
+
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+25. Hatii Card
+============================================================
+When receiving physical damage, has a 15% chance of
+inflicting Freeze on the attacker.
+
+[Every Refine Level]
+Reduces Water property damage taken by 2%.
+Increases Wind property damage taken by 2%.
+
+[Refine Rate +7 or Higher]
+Max HP +5%.
+
+[Refine Rate +9 or Higher]
+Increases the Freeze chance to 25%.
+Increases Wind property damage taken by 20%.
+
+[Combo: Stormy Knight Card]
+Increases Water property magic damage by 10%.
+Increases Wind property damage taken by 10%.
+
+Status Effect Cooldown: 3 seconds.
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+26. High Priest Card
+============================================================
+When receiving physical or magical damage, has a 3%
+chance of autocasting Level 1 Assumptio on the
+wearer.
+
+[Every Refine Level]
+Increases healing effectiveness by 2%.
+Increases Shadow property damage taken by 1%.
+
+[Refine Rate +7 or Higher]
+Increases the autocast chance to 5%.
+
+[Refine Rate +9 or Higher]
+Increases healing effectiveness by 10%.
+Increases SP consumption by 20%.
+
+[Combo: Amon Ra Card]
+Increases healing effectiveness by 10%.
+Reduces both cards' autocast chances by half.
+
+Autocast Cooldown: 3 seconds.
+Deadly Combo Card.
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+27. High Wizard Card
+============================================================
+Ignores 40% of non-Boss monsters' MDEF.
+Reduces natural SP recovery by 50%.
+
+[Every Refine Level]
+Ignores an additional 2% of non-Boss monsters' MDEF.
+Reduces natural SP recovery by 3%.
+
+[Refine Rate +7 or Higher]
+MATK +5%.
+
+[Refine Rate +9 or Higher]
+Ignores an additional 10% of non-Boss monsters'
+MDEF.
+Increases variable casting time by 20%.
+
+Deadly Combo Card.
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+28. Ifrit Card
+============================================================
+For every 10 Job Levels:
+ATK +3.
+CRIT +1.
+HIT +2.
+When receiving physical damage, has a 1% chance of
+autocasting Level 2 Earthquake.
+
+[Every Weapon Refine Level]
+ATK +5.
+CRIT +1.
+Increases Water property damage taken by 1%.
+
+[Weapon Refine Rate +7 or Higher]
+Reduces Fire property damage taken by 5%.
+
+[Weapon Refine Rate +9 or Higher]
+Increases the autocast chance to 2%.
+Increases Water property damage taken by 15%.
+
+Autocast Cooldown: 10 seconds.
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+29. Incantation Samurai Card
+============================================================
+Ignores 40% of non-Boss monsters' hard DEF.
+Disables natural HP recovery.
+Drains 1% of Max HP every 10 seconds.
+
+[Every Refine Level]
+Ignores an additional 2% of non-Boss monsters' hard
+DEF.
+Drains an additional 0.2% of Max HP every 10
+seconds.
+
+[Refine Rate +7 or Higher]
+ATK +30.
+
+[Refine Rate +9 or Higher]
+Ignores an additional 15% of non-Boss monsters' hard
+DEF.
+Increases the base HP drain to 3% of Max HP every 10
+seconds.
+
+[Gold Room]
+Increases attack speed by 100%.
+Subject to the server's maximum ASPD.
+
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+30. Kiel-D-01 Card
+============================================================
+Reduces after-cast delay by 20%.
+
+[Every Refine Level]
+Reduces after-cast delay by 1%.
+Increases SP consumption by 2%.
+
+[Refine Rate +7 or Higher]
+AGI +3.
+DEX +3.
+
+[Refine Rate +9 or Higher]
+Reduces after-cast delay by 5%.
+Increases SP consumption by 25%.
+
+Deadly Combo Card.
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+31. Kraken Card
+============================================================
+FLEE +20.
+Enables the use of Level 1 Hiding and Level 1 Raid.
+Raid has a 15% chance of inflicting Bleeding.
+
+[Every Refine Level]
+FLEE +4.
+HIT -2.
+
+[Refine Rate +7 or Higher]
+Perfect Dodge +5.
+
+[Refine Rate +9 or Higher]
+Increases Raid damage by 25%.
+Increases Fire property damage taken by 15%.
+
+Status Effect Cooldown: 3 seconds.
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+32. Ktullanux Card
+============================================================
+Increases physical and magical damage against Fire
+property monsters by 35%.
+When receiving physical damage, has a 3% chance of
+autocasting Level 10 Frost Nova.
+
+[Every Refine Level]
+Increases Water property magic damage by 2%.
+Increases Wind property damage taken by 2%.
+
+[Refine Rate +7 or Higher]
+Reduces Water property damage taken by 10%.
+
+[Refine Rate +9 or Higher]
+Increases physical and magical damage against Fire
+property monsters by 15%.
+Increases Wind property damage taken by 15%.
+
+Autocast Cooldown: 3 seconds.
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+33. Lady Tanee Card
+============================================================
+Max SP +50%.
+Max HP -25%.
+Increases Banana healing effectiveness by 100%.
+When defeating a monster, has a 2% chance of
+obtaining a Banana.
+
+[Every Refine Level]
+Max SP +2%.
+Max HP -1%.
+
+[Refine Rate +7 or Higher]
+Reduces SP consumption by 10%.
+
+[Refine Rate +9 or Higher]
+Max SP +15%.
+Max HP -15%.
+
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+34. Lord Knight Card
+============================================================
+Enables the use of Level 1 Berserk.
+ATK +5%.
+Max HP -25%.
+
+[Every Refine Level]
+Increases melee physical damage by 2%.
+Max HP -1%.
+
+[Refine Rate +7 or Higher]
+Increases physical damage by 5%.
+
+[Refine Rate +9 or Higher]
+Increases melee physical damage by 10%.
+Max HP -10%.
+
+Deadly Combo Card.
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+35. Lord of the Dead Card
+============================================================
+When performing physical attacks, has a 5% chance of
+inflicting one random status on the target:
+Stun, Curse, Silence, Poison or Bleeding.
+
+[Every Refine Level]
+ATK +5.
+MDEF -2.
+
+[Refine Rate +7 or Higher]
+Increases the status infliction chance to 7%.
+
+[Refine Rate +9 or Higher]
+Increases the status infliction chance to 10%.
+ATK -10%.
+
+Status Effect Cooldown: 3 seconds.
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+36. Maya Card
+============================================================
+Grants a 30% chance of reflecting eligible
+single-target offensive magic.
+
+[Every Refine Level]
+Increases magic reflection chance by 1 percentage
+point.
+Increases ranged physical damage taken by 1%.
+
+[Refine Rate +7 or Higher]
+MDEF +5.
+
+[Refine Rate +9 or Higher]
+Increases magic reflection chance by 10 percentage
+points.
+Increases ranged physical damage taken by 15%.
+
+Reflected damage cannot be reflected again.
+Deadly Combo Card.
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+37. Memory of Thanatos Card
+============================================================
+Physical attacks deal increased damage depending on
+the target's DEF.
+Consumes 1 SP per eligible attack.
+DEF -30.
+FLEE -30.
+
+[Every Refine Level]
+ATK +10.
+DEF -2.
+FLEE -2.
+
+[Refine Rate +7 or Higher]
+Increases physical damage against Medium size
+enemies by 5%.
+
+[Refine Rate +9 or Higher]
+Increases physical damage by 10%.
+Increases SP consumed per eligible attack to 3.
+
+Deadly Combo Card.
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+38. Mistress Card
+============================================================
+Removes the Gemstone requirement of eligible skills.
+Increases SP consumption by 25%.
+
+[Every Refine Level]
+MATK +5.
+Increases SP consumption by 2%.
+
+[Refine Rate +7 or Higher]
+INT +5.
+
+[Refine Rate +9 or Higher]
+MATK +5%.
+Increases SP consumption by 15%.
+
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+39. Moonlight Flower Card
+============================================================
+Increases movement speed by 25%.
+FLEE +15.
+
+[Every Refine Level]
+FLEE +3.
+DEF -2.
+
+[Refine Rate +7 or Higher]
+Perfect Dodge +5.
+
+[Refine Rate +9 or Higher]
+Increases movement speed by 10%.
+Max HP -10%.
+
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+40. Naght Sieger Card
+============================================================
+Increases Ghost property magic damage by 25%.
+
+[Every Refine Level]
+Increases Ghost property magic damage by 2%.
+Increases Neutral property damage taken by 1%.
+
+[Refine Rate +7 or Higher]
+MATK +5%.
+
+[Refine Rate +9 or Higher]
+Increases Ghost property magic damage by 10%.
+Increases Neutral property damage taken by 15%.
+
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+41. Nidhoggur Shadow Card
+============================================================
+Reduces fixed casting time by 30%.
+
+[Every Upper Headgear Refine Level]
+Reduces fixed casting time by 1%.
+Increases variable casting time by 1%.
+
+[Upper Headgear Refine Rate +7 or Higher]
+INT +3.
+DEX +3.
+
+[Upper Headgear Refine Rate +9 or Higher]
+Reduces fixed casting time by 10%.
+Increases variable casting time by 15%.
+
+Deadly Combo Card.
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+42. Orc Hero Card
+============================================================
+VIT +3.
+Grants immunity to Stun.
+
+[Every Refine Level]
+Max HP +1%.
+Max SP -1%.
+
+[Refine Rate +7 or Higher]
+Increases resistance to Bleeding by 50%.
+
+[Refine Rate +9 or Higher]
+Reduces Neutral property damage taken by 5%.
+Increases Ghost property damage taken by 15%.
+
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+43. Orc Lord Card
+============================================================
+Reflects 20% of incoming melee physical damage back
+to the attacker.
+
+[Every Refine Level]
+Increases melee damage reflection by 2 percentage
+points.
+Increases ranged physical damage taken by 1%.
+
+[Refine Rate +7 or Higher]
+VIT +5.
+
+[Refine Rate +9 or Higher]
+Increases melee damage reflection by 10 percentage
+points.
+Increases magical damage taken by 15%.
+
+Reflected damage cannot trigger another reflection.
+Deadly Combo Card.
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+44. Osiris Card
+============================================================
+Fully restores HP and SP when resurrected.
+
+[Every Armor Refine Level]
+Max HP +1%.
+Max SP +1%.
+Reduces incoming healing effectiveness by 1%.
+
+[Armor Refine Rate +7 or Higher]
+Max SP +5%.
+
+[Armor Refine Rate +9 or Higher]
+Reduces physical and magical damage taken by 10% for
+5 seconds after resurrection.
+Reduces incoming healing effectiveness by 15% while
+equipped.
+
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+45. Paladin Randel Card
+============================================================
+Max HP +10%.
+When receiving physical damage, has a 3% chance of
+autocasting Level 10 Grand Cross.
+[Base INT >= 110]
+Max HP +5%.
+
+[Every Armor Refine Level]
+Increases Holy Cross and Grand Cross damage by 3%.
+Increases Shadow property damage taken by 1%.
+
+[Armor Refine Rate +7 or Higher]
+VIT +5.
+
+[Armor Refine Rate +9 or Higher]
+Max HP +10%.
+Increases Shadow property damage taken by 15%.
+
+Autocast Cooldown: 3 seconds.
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+46. Pharaoh Card
+============================================================
+Reduces SP consumption by 25%.
+
+[Every Refine Level]
+Reduces SP consumption by 1%.
+ATK -0.5%.
+MATK -0.5%.
+
+[Refine Rate +7 or Higher]
+Recovers 10 SP when defeating a monster.
+
+[Refine Rate +9 or Higher]
+Reduces SP consumption by 10%.
+Reduces natural SP recovery by 50%.
+
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+47. Phreeoni Card
+============================================================
+HIT +100.
+
+[Every Refine Level]
+HIT +10.
+CRIT -1.
+
+[Refine Rate +7 or Higher]
+Perfect Hit +5%.
+
+[Refine Rate +9 or Higher]
+Perfect Hit +10%.
+Reduces critical damage by 15%.
+
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+48. Professor Celia Card
+============================================================
+MATK +7%.
+When receiving magical damage, has a 2% chance of
+autocasting Level 3 Land Protector around the
+wearer.
+[Base DEX >= 110]
+MATK +5%.
+
+[Every Refine Level]
+Increases Fire Bolt, Cold Bolt and Lightning Bolt
+damage by 3%.
+Increases variable casting time by 1%.
+
+[Refine Rate +7 or Higher]
+INT +5.
+
+[Refine Rate +9 or Higher]
+Increases Fire Bolt, Cold Bolt and Lightning Bolt
+damage by 15%.
+Increases physical damage taken by 10%.
+
+Autocast Cooldown: 10 seconds.
+Deadly Combo Card.
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+49. Queen Scaraba Card
+============================================================
+Reduces physical damage taken from Small, Medium and
+Large size PvE monsters by 5%.
+
+[Every Refine Level]
+Max HP +1%.
+FLEE -3.
+
+[Refine Rate +7 or Higher]
+Increases resistance to Silence and Stun by 20%.
+
+[Refine Rate +9 or Higher]
+Reduces physical damage taken from PvE monsters by
+5%.
+Max SP -15%.
+
+[Combo: Golden Queen Scaraba Card]
+Max HP and Max SP +10%.
+DEF +20.
+Reduces movement speed by 5%.
+
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+50. Randgris Card
+============================================================
+ATK +10%.
+Makes the compounded weapon indestructible during
+combat.
+When performing physical attacks, has a 1% chance of
+autocasting Level 1 Dispel on the target.
+
+[Every Refine Level]
+ATK +1%.
+Increases SP consumption by 2%.
+
+[Refine Rate +7 or Higher]
+Increases melee physical damage by 5%.
+
+[Refine Rate +9 or Higher]
+Increases the autocast chance to 2%.
+Increases SP consumption by 25%.
+
+Autocast Cooldown: 10 seconds.
+Deadly Combo Card.
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+51. RSX-0806 Card
+============================================================
+Grants immunity to Knockback.
+Makes the compounded armor indestructible during
+combat.
+VIT +3.
+
+[Every Refine Level]
+DEF +3.
+FLEE -3.
+
+[Refine Rate +7 or Higher]
+Reduces Neutral property damage taken by 5%.
+
+[Refine Rate +9 or Higher]
+Max HP +15%.
+Reduces movement speed by 10%.
+
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+52. Sniper Card
+============================================================
+Disables natural HP recovery.
+When performing normal physical attacks, has a 5%
+chance of absorbing 20% of the damage dealt as HP.
+
+[Every Refine Level]
+Increases ranged physical damage by 2%.
+Reduces incoming healing effectiveness by 1%.
+
+[Refine Rate +7 or Higher]
+HIT +30.
+
+[Refine Rate +9 or Higher]
+Increases HP absorption chance to 10%.
+Reduces incoming healing effectiveness by 25%.
+
+[Combo: Dracula Card]
+Increases HP and SP absorption amounts by 5
+percentage points.
+Increases SP consumption by 25%.
+
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+53. Stalker Gertie Card
+============================================================
+HIT +20.
+When receiving physical damage, has a 1% chance of
+autocasting Level 1 Full Strip on the attacker.
+[Base LUK >= 110]
+HIT +20.
+
+[Every Refine Level]
+FLEE +3.
+HIT +3.
+Max HP -1%.
+
+[Refine Rate +7 or Higher]
+Perfect Dodge +5.
+
+[Refine Rate +9 or Higher]
+Increases the autocast chance to 2%.
+Reduces physical damage dealt by 10%.
+
+Autocast Cooldown: 10 seconds.
+Deadly Combo Card.
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+54. Stormy Knight Card
+============================================================
+When performing physical attacks, has a 2% chance of
+autocasting Level 2 Storm Gust.
+Has a 5% chance of inflicting Freeze on the target
+when physically attacking.
+
+[Every Refine Level]
+Increases Water property magic damage by 2%.
+Increases Wind property damage taken by 2%.
+
+[Refine Rate +7 or Higher]
+INT +5.
+
+[Refine Rate +9 or Higher]
+Increases the Freeze chance to 10%.
+Increases Wind property damage taken by 15%.
+
+[Combo: Hatii Card]
+Increases Water property magic damage by 10%.
+Increases Wind property damage taken by 10%.
+
+Autocast Cooldown: 3 seconds.
+Status Effect Cooldown: 3 seconds.
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+55. Tao Gunka Card
+============================================================
+Max HP +60%.
+DEF -30.
+MDEF -30.
+
+[Every Refine Level]
+Max HP +3%.
+DEF -2.
+MDEF -2.
+
+[Refine Rate +7 or Higher]
+Max HP +10%.
+
+[Refine Rate +9 or Higher]
+Max HP +15%.
+Reduces incoming healing effectiveness by 20%.
+
+Deadly Combo Card.
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+56. Turtle General Card
+============================================================
+Increases melee physical damage by 15%.
+When performing melee physical attacks, has a 3%
+chance of autocasting Level 10 Magnum Break.
+
+[Every Weapon Refine Level]
+Increases melee physical damage by 2%.
+Increases Water property damage taken by 1%.
+
+[Weapon Refine Rate +7 or Higher]
+STR +10.
+Increases ranged physical damage taken by 10%.
+
+[Weapon Refine Rate +9 or Higher]
+Increases melee physical damage by 5%.
+Increases Water property damage taken by 15%.
+
+Autocast Cooldown: 3 seconds.
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+57. Vesper Card
+============================================================
+DEX +2.
+Ignores 30% of Boss monsters' MDEF.
+
+[Every Refine Level]
+Ignores an additional 2% of Boss monsters' MDEF.
+Increases physical damage taken by 1%.
+
+[Refine Rate +7 or Higher]
+Increases magical damage against Boss monsters by
+5%.
+
+[Refine Rate +9 or Higher]
+Ignores an additional 10% of Boss monsters' MDEF.
+Max HP -10%.
+
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+58. White Lady Card
+============================================================
+Increases healing effectiveness by 25%.
+Increases SP consumption by 15%.
+
+[Every Refine Level]
+Increases healing effectiveness by 2%.
+Increases SP consumption by 2%.
+
+[Refine Rate +7 or Higher]
+INT +5.
+
+[Refine Rate +9 or Higher]
+Increases healing effectiveness by 10%.
+Max SP -15%.
+
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+59. Whitesmith Card
+============================================================
+When performing physical attacks, has a 4% chance of
+breaking the target's weapon and a 3% chance of
+breaking the target's armor.
+
+[Every Refine Level]
+ATK +5.
+HIT -2.
+
+[Refine Rate +7 or Higher]
+Increases Cart Termination damage by 10%.
+
+[Refine Rate +9 or Higher]
+Increases weapon break chance to 6%.
+Increases armor break chance to 5%.
+Increases attack delay by 10%.
+
+Equipment Break Cooldown: 3 seconds.
+Deadly Combo Card.
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+============================================================
+60. Wounded Morroc Card
+============================================================
+Increases magical damage by 5%.
+Reduces after-cast delay by 5%.
+
+[Every Footgear Refine Level]
+MATK +5.
+Increases Holy property damage taken by 1%.
+
+[Footgear Refine Rate +7 or Higher]
+Increases Shadow property magic damage by 5%.
+
+[Footgear Refine Rate +9 or Higher]
+Increases magical damage by 10%.
+Increases Holy property damage taken by 15%.
+
+Maximum Refine Scaling: +10.
+Card Limit: 1.
+
+IMPLEMENTATION NOTE
+These are proposed card descriptions, not implemented item scripts.
+Custom cooldowns, card limits, and accessory-linked refinement
+may require emulator scripting or source modifications.
