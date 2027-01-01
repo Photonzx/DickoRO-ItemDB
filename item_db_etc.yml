@@ -7700,21 +7700,32 @@ Body:
     Script: |
       bonus bBaseAtk,10;
       bonus bCastrate,20;
-  - Id: 4372
+    - Id: 4372
     AegisName: Bacsojin_Card
     Name: White Lady Card
     Type: Card
     Buy: 20
     Weight: 10
     Locations:
-      Head_Low: true
-      Head_Mid: true
       Head_Top: true
-    Flags:
-      BuyingStore: true
+      Head_Mid: true
+      Head_Low: true
     Script: |
-      bonus bHealPower,30;
-      bonus bUseSPrate,15;
+      .@r = min(getrefine(),10);
+
+      bonus bHealPower,25+.@r;
+      bonus bUseSPrate,15+(2*.@r);
+
+      if (.@r >= 7) {
+        if (Class == Job_Alchemist || Class == Job_Creator) {
+          bonus2 bSkillHeal,"AM_POTIONPITCHER",10;
+          bonus2 bSkillHeal,"CR_SLIMPITCHER",10;
+        }
+        if (Class == Job_Priest || Class == Job_High_Priest) {
+          bonus2 bSkillHeal,"AL_HEAL",10;
+          bonus2 bSkillHeal,"PR_SANCTUARY",10;
+        }
+      }
   - Id: 4373
     AegisName: Chung_E_Card
     Name: Green Maiden Card
